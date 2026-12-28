@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "guide_schema_version": 1,
-  "generated_at": "2026-12-28T21:31:07Z",
+  "generated_at": "2026-12-28T21:50:44Z",
   "timezone": "America/Santiago",
   "channel_count": 16,
   "channels_with_programmes": 11,
@@ -9,7 +9,7 @@
   "files": {
     "epg.json": {
       "bytes": 67621,
-      "sha256": "e273b19a219c48fbb5e02585ccbf524be0c79afedcb41c7fe818ba53d981a246"
+      "sha256": "0b2a410581ac92c16d3923324cbf30bcf761bae8a189c6eee72a2459ac188ab0"
     },
     "epg.xml": {
       "bytes": 68611,
