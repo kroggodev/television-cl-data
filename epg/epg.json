@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "tecnocentro",
-  "generated_at": "2026-12-28T21:50:44Z",
+  "generated_at": "2026-12-29T07:37:01Z",
   "timezone": "America/Santiago",
   "channels": [
     {
@@ -9,41 +9,6 @@
       "name": "Canal 13",
       "provider_id": "LCH603",
       "programmes": [
-        {
-          "title": "Alfombra Roja",
-          "start": "2026-12-28T19:50:00Z",
-          "end": "2026-12-28T22:30:00Z"
-        },
-        {
-          "title": "Qué dice Chile",
-          "start": "2026-12-28T22:30:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "Teletrece Noticias",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T01:30:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-29T01:30:00Z",
-          "end": "2026-12-29T01:40:00Z"
-        },
-        {
-          "title": "Vértigo extremo",
-          "start": "2026-12-29T01:40:00Z",
-          "end": "2026-12-29T04:00:00Z"
-        },
-        {
-          "title": "Tres Gracias",
-          "start": "2026-12-29T04:00:00Z",
-          "end": "2026-12-29T05:30:00Z"
-        },
-        {
-          "title": "Teletrece noche",
-          "start": "2026-12-29T05:30:00Z",
-          "end": "2026-12-29T06:30:00Z"
-        },
         {
           "title": "Tu día",
           "start": "2026-12-29T06:30:00Z",
@@ -92,16 +57,16 @@
         {
           "title": "Teletrece Noticias",
           "start": "2026-12-30T00:00:00Z",
-          "end": "2026-12-30T01:30:00Z"
+          "end": "2026-12-30T01:35:00Z"
         },
         {
           "title": "El tiempo",
-          "start": "2026-12-30T01:30:00Z",
-          "end": "2026-12-30T01:40:00Z"
+          "start": "2026-12-30T01:35:00Z",
+          "end": "2026-12-30T01:45:00Z"
         },
         {
           "title": "Siempre hay un chileno",
-          "start": "2026-12-30T01:40:00Z",
+          "start": "2026-12-30T01:45:00Z",
           "end": "2026-12-30T03:15:00Z"
         },
         {
@@ -153,6 +118,46 @@
           "title": "Tres Gracias",
           "start": "2026-12-30T18:40:00Z",
           "end": "2026-12-30T19:50:00Z"
+        },
+        {
+          "title": "Alfombra Roja",
+          "start": "2026-12-30T19:50:00Z",
+          "end": "2026-12-30T22:30:00Z"
+        },
+        {
+          "title": "Qué dice Chile",
+          "start": "2026-12-30T22:30:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "Teletrece Noticias",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T01:35:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2026-12-31T01:35:00Z",
+          "end": "2026-12-31T01:45:00Z"
+        },
+        {
+          "title": "Vértigo",
+          "start": "2026-12-31T01:45:00Z",
+          "end": "2026-12-31T04:15:00Z"
+        },
+        {
+          "title": "Tres Gracias",
+          "start": "2026-12-31T04:15:00Z",
+          "end": "2026-12-31T05:15:00Z"
+        },
+        {
+          "title": "Teletrece noche",
+          "start": "2026-12-31T05:15:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "Tu día",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T08:00:00Z"
         }
       ]
     },
@@ -161,51 +166,6 @@
       "name": "Mega",
       "provider_id": "LCH865",
       "programmes": [
-        {
-          "title": "Dale play verano",
-          "start": "2026-12-28T21:15:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Meganoticias prime",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-29T00:15:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-29T00:15:00Z",
-          "end": "2026-12-29T00:20:00Z"
-        },
-        {
-          "title": "Reunión de superados",
-          "start": "2026-12-29T00:20:00Z",
-          "end": "2026-12-29T01:10:00Z"
-        },
-        {
-          "title": "Prohibida obsesión",
-          "start": "2026-12-29T01:10:00Z",
-          "end": "2026-12-29T02:00:00Z"
-        },
-        {
-          "title": "¿Volverías con tu ex?",
-          "start": "2026-12-29T02:00:00Z",
-          "end": "2026-12-29T03:30:00Z"
-        },
-        {
-          "title": "La hora de jugar",
-          "start": "2026-12-29T03:30:00Z",
-          "end": "2026-12-29T04:15:00Z"
-        },
-        {
-          "title": "Dale play",
-          "start": "2026-12-29T04:15:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
-        {
-          "title": "Reunión de superados",
-          "start": "2026-12-29T06:00:00Z",
-          "end": "2026-12-29T07:00:00Z"
-        },
         {
           "title": "Meganoticias",
           "start": "2026-12-29T07:00:00Z",
@@ -330,6 +290,66 @@
           "title": "Carmen Gloria: Fuerte y claro",
           "start": "2026-12-30T18:45:00Z",
           "end": "2026-12-30T19:45:00Z"
+        },
+        {
+          "title": "La Baronesa",
+          "start": "2026-12-30T19:45:00Z",
+          "end": "2026-12-30T20:20:00Z"
+        },
+        {
+          "title": "La Baronesa",
+          "start": "2026-12-30T20:20:00Z",
+          "end": "2026-12-30T21:15:00Z"
+        },
+        {
+          "title": "Dale play verano",
+          "start": "2026-12-30T21:15:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Meganoticias prime",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T00:15:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2026-12-31T00:15:00Z",
+          "end": "2026-12-31T00:20:00Z"
+        },
+        {
+          "title": "Reunión de superados",
+          "start": "2026-12-31T00:20:00Z",
+          "end": "2026-12-31T01:10:00Z"
+        },
+        {
+          "title": "Prohibida obsesión",
+          "start": "2026-12-31T01:10:00Z",
+          "end": "2026-12-31T02:00:00Z"
+        },
+        {
+          "title": "¿Volverías con tu ex?",
+          "start": "2026-12-31T02:00:00Z",
+          "end": "2026-12-31T03:30:00Z"
+        },
+        {
+          "title": "La hora de jugar",
+          "start": "2026-12-31T03:30:00Z",
+          "end": "2026-12-31T04:15:00Z"
+        },
+        {
+          "title": "Dale play",
+          "start": "2026-12-31T04:15:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "Reunión de superados",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T07:00:00Z"
+        },
+        {
+          "title": "Meganoticias",
+          "start": "2026-12-31T07:00:00Z",
+          "end": "2026-12-31T08:45:00Z"
         }
       ]
     },
@@ -338,31 +358,6 @@
       "name": "Chilevisión",
       "provider_id": "LCH629",
       "programmes": [
-        {
-          "title": "Plan perfecto",
-          "start": "2026-12-28T20:30:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Chilevisión noticias central",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-29T01:30:00Z"
-        },
-        {
-          "title": "Gran hermano",
-          "start": "2026-12-29T01:30:00Z",
-          "end": "2026-12-29T04:00:00Z"
-        },
-        {
-          "title": "Espiando la casa",
-          "start": "2026-12-29T04:00:00Z",
-          "end": "2026-12-29T05:00:00Z"
-        },
-        {
-          "title": "Traicionada",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
         {
           "title": "Programación trasnoche",
           "start": "2026-12-29T06:00:00Z",
@@ -447,6 +442,36 @@
           "title": "Contigo en directo",
           "start": "2026-12-30T18:30:00Z",
           "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Plan perfecto",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Chilevisión noticias central",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T01:30:00Z"
+        },
+        {
+          "title": "Gran hermano",
+          "start": "2026-12-31T01:30:00Z",
+          "end": "2026-12-31T04:00:00Z"
+        },
+        {
+          "title": "Espiando la casa",
+          "start": "2026-12-31T04:00:00Z",
+          "end": "2026-12-31T05:00:00Z"
+        },
+        {
+          "title": "Traicionada",
+          "start": "2026-12-31T05:00:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "Programación trasnoche",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T08:30:00Z"
         }
       ]
     },
@@ -455,51 +480,6 @@
       "name": "TVN",
       "provider_id": "LCH1227",
       "programmes": [
-        {
-          "title": "Caso cerrado",
-          "start": "2026-12-28T20:30:00Z",
-          "end": "2026-12-28T22:00:00Z"
-        },
-        {
-          "title": "¡Ahora caigo!",
-          "start": "2026-12-28T22:00:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T01:35:00Z"
-        },
-        {
-          "title": "TV Tiempo",
-          "start": "2026-12-29T01:35:00Z",
-          "end": "2026-12-29T01:40:00Z"
-        },
-        {
-          "title": "MasterChef Chile",
-          "start": "2026-12-29T01:40:00Z",
-          "end": "2026-12-29T03:45:00Z"
-        },
-        {
-          "title": "¿Dónde está mi hija?",
-          "start": "2026-12-29T03:45:00Z",
-          "end": "2026-12-29T04:45:00Z"
-        },
-        {
-          "title": "24 horas al cierre",
-          "start": "2026-12-29T04:45:00Z",
-          "end": "2026-12-29T05:30:00Z"
-        },
-        {
-          "title": "TV tiempo final",
-          "start": "2026-12-29T05:30:00Z",
-          "end": "2026-12-29T05:45:00Z"
-        },
-        {
-          "title": "Sucupira",
-          "start": "2026-12-29T05:45:00Z",
-          "end": "2026-12-29T06:15:00Z"
-        },
         {
           "title": "El Medio Día",
           "start": "2026-12-29T06:15:00Z",
@@ -629,6 +609,61 @@
           "title": "Sucupira",
           "start": "2026-12-30T18:00:00Z",
           "end": "2026-12-30T19:15:00Z"
+        },
+        {
+          "title": "La promesa",
+          "start": "2026-12-30T19:15:00Z",
+          "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Caso cerrado",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T22:00:00Z"
+        },
+        {
+          "title": "¡Ahora caigo!",
+          "start": "2026-12-30T22:00:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "24 horas central",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T01:35:00Z"
+        },
+        {
+          "title": "TV Tiempo",
+          "start": "2026-12-31T01:35:00Z",
+          "end": "2026-12-31T01:40:00Z"
+        },
+        {
+          "title": "MasterChef Chile",
+          "start": "2026-12-31T01:40:00Z",
+          "end": "2026-12-31T03:45:00Z"
+        },
+        {
+          "title": "¿Dónde está mi hija?",
+          "start": "2026-12-31T03:45:00Z",
+          "end": "2026-12-31T04:45:00Z"
+        },
+        {
+          "title": "24 horas al cierre",
+          "start": "2026-12-31T04:45:00Z",
+          "end": "2026-12-31T05:30:00Z"
+        },
+        {
+          "title": "TV tiempo final",
+          "start": "2026-12-31T05:30:00Z",
+          "end": "2026-12-31T05:45:00Z"
+        },
+        {
+          "title": "Sucupira",
+          "start": "2026-12-31T05:45:00Z",
+          "end": "2026-12-31T06:15:00Z"
+        },
+        {
+          "title": "El Medio Día",
+          "start": "2026-12-31T06:15:00Z",
+          "end": "2026-12-31T08:00:00Z"
         }
       ]
     },
@@ -637,26 +672,6 @@
       "name": "La Red",
       "provider_id": "LCH1202",
       "programmes": [
-        {
-          "title": "Hudson & Rex",
-          "start": "2026-12-28T21:30:00Z",
-          "end": "2026-12-28T22:30:00Z"
-        },
-        {
-          "title": "El tesoro",
-          "start": "2026-12-28T22:30:00Z",
-          "end": "2026-12-28T23:45:00Z"
-        },
-        {
-          "title": "Into the Badlands",
-          "start": "2026-12-28T23:45:00Z",
-          "end": "2026-12-29T01:00:00Z"
-        },
-        {
-          "title": "Película",
-          "start": "2026-12-29T01:00:00Z",
-          "end": "2026-12-29T03:00:00Z"
-        },
         {
           "title": "Fuera del aire",
           "start": "2026-12-29T03:00:00Z",
@@ -806,6 +821,41 @@
           "title": "De vuelta al barrio",
           "start": "2026-12-30T18:00:00Z",
           "end": "2026-12-30T20:00:00Z"
+        },
+        {
+          "title": "Nazaré",
+          "start": "2026-12-30T20:00:00Z",
+          "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Las muñecas de la mafia 2",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T21:30:00Z"
+        },
+        {
+          "title": "Hudson & Rex",
+          "start": "2026-12-30T21:30:00Z",
+          "end": "2026-12-30T22:30:00Z"
+        },
+        {
+          "title": "El tesoro",
+          "start": "2026-12-30T22:30:00Z",
+          "end": "2026-12-30T23:45:00Z"
+        },
+        {
+          "title": "Into the Badlands",
+          "start": "2026-12-30T23:45:00Z",
+          "end": "2026-12-31T01:00:00Z"
+        },
+        {
+          "title": "Película",
+          "start": "2026-12-31T01:00:00Z",
+          "end": "2026-12-31T03:00:00Z"
+        },
+        {
+          "title": "Fuera del aire",
+          "start": "2026-12-31T03:00:00Z",
+          "end": "2026-12-31T10:00:00Z"
         }
       ]
     },
@@ -814,41 +864,6 @@
       "name": "TV+",
       "provider_id": "LCH650",
       "programmes": [
-        {
-          "title": "No es lo mismo",
-          "start": "2026-12-28T21:00:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Se puso bueno",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-29T00:30:00Z"
-        },
-        {
-          "title": "Infieles",
-          "start": "2026-12-29T00:30:00Z",
-          "end": "2026-12-29T01:00:00Z"
-        },
-        {
-          "title": "Tal cual",
-          "start": "2026-12-29T01:00:00Z",
-          "end": "2026-12-29T02:30:00Z"
-        },
-        {
-          "title": "TOC Show",
-          "start": "2026-12-29T02:30:00Z",
-          "end": "2026-12-29T03:30:00Z"
-        },
-        {
-          "title": "Sígueme y te sigo",
-          "start": "2026-12-29T03:30:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
-        {
-          "title": "Somos un plato",
-          "start": "2026-12-29T06:00:00Z",
-          "end": "2026-12-29T07:00:00Z"
-        },
         {
           "title": "Película",
           "start": "2026-12-29T07:00:00Z",
@@ -1048,6 +1063,61 @@
           "title": "Se puso bueno",
           "start": "2026-12-30T19:00:00Z",
           "end": "2026-12-30T20:00:00Z"
+        },
+        {
+          "title": "Tal cual",
+          "start": "2026-12-30T20:00:00Z",
+          "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Secretos",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T21:00:00Z"
+        },
+        {
+          "title": "No es lo mismo",
+          "start": "2026-12-30T21:00:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Se puso bueno",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T00:30:00Z"
+        },
+        {
+          "title": "Infieles",
+          "start": "2026-12-31T00:30:00Z",
+          "end": "2026-12-31T01:00:00Z"
+        },
+        {
+          "title": "Tal cual",
+          "start": "2026-12-31T01:00:00Z",
+          "end": "2026-12-31T02:30:00Z"
+        },
+        {
+          "title": "Ya no estoy pa' eso",
+          "start": "2026-12-31T02:30:00Z",
+          "end": "2026-12-31T03:30:00Z"
+        },
+        {
+          "title": "Se puso bueno",
+          "start": "2026-12-31T03:30:00Z",
+          "end": "2026-12-31T05:00:00Z"
+        },
+        {
+          "title": "Pachamama y Putumayo",
+          "start": "2026-12-31T05:00:00Z",
+          "end": "2026-12-31T05:30:00Z"
+        },
+        {
+          "title": "Tal cual",
+          "start": "2026-12-31T05:30:00Z",
+          "end": "2026-12-31T07:00:00Z"
+        },
+        {
+          "title": "Ya no estoy pa' eso",
+          "start": "2026-12-31T07:00:00Z",
+          "end": "2026-12-31T08:00:00Z"
         }
       ]
     },
@@ -1056,81 +1126,6 @@
       "name": "TVN 24 Horas",
       "provider_id": "LCH2180",
       "programmes": [
-        {
-          "title": "Noticias 24",
-          "start": "2026-12-28T21:00:00Z",
-          "end": "2026-12-28T22:00:00Z"
-        },
-        {
-          "title": "Noticias 24",
-          "start": "2026-12-28T22:00:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "24 horas deportes",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T01:30:00Z"
-        },
-        {
-          "title": "Economía DW",
-          "start": "2026-12-29T01:30:00Z",
-          "end": "2026-12-29T01:45:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2026-12-29T01:45:00Z",
-          "end": "2026-12-29T02:00:00Z"
-        },
-        {
-          "title": "Vía pública",
-          "start": "2026-12-29T02:00:00Z",
-          "end": "2026-12-29T03:00:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-29T03:00:00Z",
-          "end": "2026-12-29T03:30:00Z"
-        },
-        {
-          "title": "24 horas deportes",
-          "start": "2026-12-29T03:30:00Z",
-          "end": "2026-12-29T04:00:00Z"
-        },
-        {
-          "title": "24 horas al cierre",
-          "start": "2026-12-29T04:00:00Z",
-          "end": "2026-12-29T04:45:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2026-12-29T04:45:00Z",
-          "end": "2026-12-29T05:00:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-29T05:30:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-29T05:30:00Z",
-          "end": "2026-12-29T06:15:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-29T06:15:00Z",
-          "end": "2026-12-29T06:45:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-29T06:45:00Z",
-          "end": "2026-12-29T07:30:00Z"
-        },
         {
           "title": "24 horas deportes",
           "start": "2026-12-29T07:30:00Z",
@@ -1350,6 +1345,81 @@
           "title": "Noticias 24",
           "start": "2026-12-30T19:00:00Z",
           "end": "2026-12-30T21:00:00Z"
+        },
+        {
+          "title": "Noticias 24",
+          "start": "2026-12-30T21:00:00Z",
+          "end": "2026-12-30T22:00:00Z"
+        },
+        {
+          "title": "Noticias 24",
+          "start": "2026-12-30T22:00:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "24 horas deportes",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "24 horas central",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T01:30:00Z"
+        },
+        {
+          "title": "Ventana al mundo",
+          "start": "2026-12-31T01:30:00Z",
+          "end": "2026-12-31T01:45:00Z"
+        },
+        {
+          "title": "Entrevistas 24",
+          "start": "2026-12-31T01:45:00Z",
+          "end": "2026-12-31T02:00:00Z"
+        },
+        {
+          "title": "Vía pública",
+          "start": "2026-12-31T02:00:00Z",
+          "end": "2026-12-31T03:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T03:00:00Z",
+          "end": "2026-12-31T03:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T03:30:00Z",
+          "end": "2026-12-31T04:00:00Z"
+        },
+        {
+          "title": "24 horas al cierre",
+          "start": "2026-12-31T04:00:00Z",
+          "end": "2026-12-31T04:45:00Z"
+        },
+        {
+          "title": "Entrevistas 24",
+          "start": "2026-12-31T04:45:00Z",
+          "end": "2026-12-31T05:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T05:00:00Z",
+          "end": "2026-12-31T05:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T05:30:00Z",
+          "end": "2026-12-31T06:15:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T06:15:00Z",
+          "end": "2026-12-31T06:45:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2026-12-31T06:45:00Z",
+          "end": "2026-12-31T07:30:00Z"
         }
       ]
     },
@@ -1358,41 +1428,6 @@
       "name": "CHV Noticias",
       "provider_id": "LCH7017",
       "programmes": [
-        {
-          "title": "CHV Noticias PM",
-          "start": "2026-12-28T21:30:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Deportes en CHV Noticias",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-28T23:30:00Z"
-        },
-        {
-          "title": "Hoy en el mundo",
-          "start": "2026-12-29T01:30:00Z",
-          "end": "2026-12-29T02:00:00Z"
-        },
-        {
-          "title": "Chilevisión noticias informa",
-          "start": "2026-12-29T02:00:00Z",
-          "end": "2026-12-29T03:30:00Z"
-        },
-        {
-          "title": "A fondo CHV Noticias",
-          "start": "2026-12-29T03:30:00Z",
-          "end": "2026-12-29T04:30:00Z"
-        },
-        {
-          "title": "CHV Noticias te ayuda",
-          "start": "2026-12-29T04:30:00Z",
-          "end": "2026-12-29T05:00:00Z"
-        },
-        {
-          "title": "A fondo CHV Noticias",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
         {
           "title": "Chilevisión noticias central",
           "start": "2026-12-29T06:00:00Z",
@@ -1527,6 +1562,71 @@
           "title": "Bolsillo CHV",
           "start": "2026-12-30T18:30:00Z",
           "end": "2026-12-30T19:30:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2026-12-30T19:30:00Z",
+          "end": "2026-12-30T20:00:00Z"
+        },
+        {
+          "title": "Hoy en el mundo",
+          "start": "2026-12-30T20:00:00Z",
+          "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Avance CHV noticias PM",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T21:00:00Z"
+        },
+        {
+          "title": "Deportes en CHV Noticias",
+          "start": "2026-12-30T21:00:00Z",
+          "end": "2026-12-30T21:30:00Z"
+        },
+        {
+          "title": "CHV Noticias PM",
+          "start": "2026-12-30T21:30:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Chilevisión noticias central",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T01:30:00Z"
+        },
+        {
+          "title": "Hoy en el mundo",
+          "start": "2026-12-31T01:30:00Z",
+          "end": "2026-12-31T02:00:00Z"
+        },
+        {
+          "title": "Chilevisión noticias informa",
+          "start": "2026-12-31T02:00:00Z",
+          "end": "2026-12-31T03:30:00Z"
+        },
+        {
+          "title": "Deportes en CHV Noticias",
+          "start": "2026-12-31T03:30:00Z",
+          "end": "2026-12-31T04:00:00Z"
+        },
+        {
+          "title": "Hoy en el mundo",
+          "start": "2026-12-31T04:00:00Z",
+          "end": "2026-12-31T04:30:00Z"
+        },
+        {
+          "title": "Bolsillo CHV",
+          "start": "2026-12-31T04:30:00Z",
+          "end": "2026-12-31T05:30:00Z"
+        },
+        {
+          "title": "Reportajes: CHV Noticias",
+          "start": "2026-12-31T05:30:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "Chilevisión noticias central",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T08:30:00Z"
         }
       ]
     },
@@ -1535,66 +1635,6 @@
       "name": "T13",
       "provider_id": "LCH6525",
       "programmes": [
-        {
-          "title": "Me enteré por la prensa",
-          "start": "2026-12-28T21:00:00Z",
-          "end": "2026-12-28T22:00:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-28T22:00:00Z",
-          "end": "2026-12-28T22:30:00Z"
-        },
-        {
-          "title": "Estamos en vivo",
-          "start": "2026-12-28T22:30:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Micrófono abierto",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "Teletrece Noticias",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T01:30:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-29T01:30:00Z",
-          "end": "2026-12-29T01:40:00Z"
-        },
-        {
-          "title": "Me enteré por la prensa",
-          "start": "2026-12-29T01:40:00Z",
-          "end": "2026-12-29T02:40:00Z"
-        },
-        {
-          "title": "Micrófono abierto",
-          "start": "2026-12-29T02:40:00Z",
-          "end": "2026-12-29T03:40:00Z"
-        },
-        {
-          "title": "Informe T13",
-          "start": "2026-12-29T03:40:00Z",
-          "end": "2026-12-29T04:20:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-29T04:20:00Z",
-          "end": "2026-12-29T05:00:00Z"
-        },
-        {
-          "title": "Teletrece noche",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
-        {
-          "title": "Informe T13",
-          "start": "2026-12-29T06:00:00Z",
-          "end": "2026-12-29T07:00:00Z"
-        },
         {
           "title": "Conversaciones T13",
           "start": "2026-12-29T07:00:00Z",
@@ -1774,6 +1814,71 @@
           "title": "T13 en vivo",
           "start": "2026-12-30T18:40:00Z",
           "end": "2026-12-30T21:00:00Z"
+        },
+        {
+          "title": "Me enteré por la prensa",
+          "start": "2026-12-30T21:00:00Z",
+          "end": "2026-12-30T22:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2026-12-30T22:00:00Z",
+          "end": "2026-12-30T22:30:00Z"
+        },
+        {
+          "title": "Estamos en vivo",
+          "start": "2026-12-30T22:30:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Micrófono abierto",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "Teletrece Noticias",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T01:30:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2026-12-31T01:30:00Z",
+          "end": "2026-12-31T01:40:00Z"
+        },
+        {
+          "title": "Me enteré por la prensa",
+          "start": "2026-12-31T01:40:00Z",
+          "end": "2026-12-31T02:40:00Z"
+        },
+        {
+          "title": "Micrófono abierto",
+          "start": "2026-12-31T02:40:00Z",
+          "end": "2026-12-31T03:40:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2026-12-31T03:40:00Z",
+          "end": "2026-12-31T04:20:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2026-12-31T04:20:00Z",
+          "end": "2026-12-31T05:00:00Z"
+        },
+        {
+          "title": "Teletrece noche",
+          "start": "2026-12-31T05:00:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T07:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2026-12-31T07:00:00Z",
+          "end": "2026-12-31T08:00:00Z"
         }
       ]
     },
@@ -1782,101 +1887,6 @@
       "name": "Bío Bío TV",
       "provider_id": "LCH7298",
       "programmes": [
-        {
-          "title": "Radiograma noche",
-          "start": "2026-12-28T21:00:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "Causa y efecto",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-28T23:15:00Z"
-        },
-        {
-          "title": "Tema del día",
-          "start": "2026-12-28T23:15:00Z",
-          "end": "2026-12-28T23:30:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2026-12-28T23:30:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T00:05:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2026-12-29T00:05:00Z",
-          "end": "2026-12-29T01:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T01:00:00Z",
-          "end": "2026-12-29T01:10:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2026-12-29T01:10:00Z",
-          "end": "2026-12-29T02:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T02:00:00Z",
-          "end": "2026-12-29T02:05:00Z"
-        },
-        {
-          "title": "¿Quién serIA?",
-          "start": "2026-12-29T02:05:00Z",
-          "end": "2026-12-29T03:00:00Z"
-        },
-        {
-          "title": "Radiograma medianoche",
-          "start": "2026-12-29T03:00:00Z",
-          "end": "2026-12-29T03:30:00Z"
-        },
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-29T03:30:00Z",
-          "end": "2026-12-29T04:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T04:00:00Z",
-          "end": "2026-12-29T04:10:00Z"
-        },
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-29T04:10:00Z",
-          "end": "2026-12-29T05:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T05:00:00Z",
-          "end": "2026-12-29T05:10:00Z"
-        },
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-29T05:10:00Z",
-          "end": "2026-12-29T06:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T06:00:00Z",
-          "end": "2026-12-29T06:10:00Z"
-        },
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-29T06:10:00Z",
-          "end": "2026-12-29T07:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-29T07:00:00Z",
-          "end": "2026-12-29T07:10:00Z"
-        },
         {
           "title": "El trasnoche de la radio",
           "start": "2026-12-29T07:10:00Z",
@@ -1895,11 +1905,11 @@
         {
           "title": "Radiograma matinal",
           "start": "2026-12-29T09:00:00Z",
-          "end": "2026-12-29T13:15:00Z"
+          "end": "2026-12-29T13:10:00Z"
         },
         {
           "title": "Expreso Bío Bío",
-          "start": "2026-12-29T13:15:00Z",
+          "start": "2026-12-29T13:10:00Z",
           "end": "2026-12-29T14:00:00Z"
         },
         {
@@ -1925,21 +1935,21 @@
         {
           "title": "Radiograma mediodía",
           "start": "2026-12-29T16:00:00Z",
-          "end": "2026-12-29T17:15:00Z"
+          "end": "2026-12-29T17:10:00Z"
         },
         {
           "title": "Expreso PM",
-          "start": "2026-12-29T17:15:00Z",
+          "start": "2026-12-29T17:10:00Z",
           "end": "2026-12-29T18:00:00Z"
         },
         {
           "title": "El informador",
           "start": "2026-12-29T18:00:00Z",
-          "end": "2026-12-29T18:15:00Z"
+          "end": "2026-12-29T18:10:00Z"
         },
         {
-          "title": "Expreso PM",
-          "start": "2026-12-29T18:15:00Z",
+          "title": "Nada está dicho",
+          "start": "2026-12-29T18:10:00Z",
           "end": "2026-12-29T19:00:00Z"
         },
         {
@@ -2080,11 +2090,11 @@
         {
           "title": "Radiograma matinal",
           "start": "2026-12-30T09:00:00Z",
-          "end": "2026-12-30T13:15:00Z"
+          "end": "2026-12-30T13:10:00Z"
         },
         {
           "title": "Expreso Bío Bío",
-          "start": "2026-12-30T13:15:00Z",
+          "start": "2026-12-30T13:10:00Z",
           "end": "2026-12-30T14:00:00Z"
         },
         {
@@ -2110,27 +2120,137 @@
         {
           "title": "Radiograma mediodía",
           "start": "2026-12-30T16:00:00Z",
-          "end": "2026-12-30T17:15:00Z"
+          "end": "2026-12-30T17:10:00Z"
         },
         {
           "title": "Expreso PM",
-          "start": "2026-12-30T17:15:00Z",
+          "start": "2026-12-30T17:10:00Z",
           "end": "2026-12-30T18:00:00Z"
         },
         {
           "title": "El informador",
           "start": "2026-12-30T18:00:00Z",
-          "end": "2026-12-30T18:15:00Z"
+          "end": "2026-12-30T18:10:00Z"
         },
         {
-          "title": "Expreso PM",
-          "start": "2026-12-30T18:15:00Z",
+          "title": "Nada está dicho",
+          "start": "2026-12-30T18:10:00Z",
           "end": "2026-12-30T19:00:00Z"
         },
         {
           "title": "El informador",
           "start": "2026-12-30T19:00:00Z",
           "end": "2026-12-30T19:10:00Z"
+        },
+        {
+          "title": "La tarde de Bio Bio",
+          "start": "2026-12-30T19:10:00Z",
+          "end": "2026-12-30T20:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-30T20:00:00Z",
+          "end": "2026-12-30T20:10:00Z"
+        },
+        {
+          "title": "La tarde de Bio Bio",
+          "start": "2026-12-30T20:10:00Z",
+          "end": "2026-12-30T21:00:00Z"
+        },
+        {
+          "title": "Radiograma noche",
+          "start": "2026-12-30T21:00:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "Causa y efecto",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-30T23:15:00Z"
+        },
+        {
+          "title": "Tema del día",
+          "start": "2026-12-30T23:15:00Z",
+          "end": "2026-12-30T23:30:00Z"
+        },
+        {
+          "title": "Hoy en la radio",
+          "start": "2026-12-30T23:30:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T00:05:00Z"
+        },
+        {
+          "title": "Hoy en la radio",
+          "start": "2026-12-31T00:05:00Z",
+          "end": "2026-12-31T01:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T01:00:00Z",
+          "end": "2026-12-31T01:10:00Z"
+        },
+        {
+          "title": "Hoy en la radio",
+          "start": "2026-12-31T01:10:00Z",
+          "end": "2026-12-31T02:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T02:00:00Z",
+          "end": "2026-12-31T02:05:00Z"
+        },
+        {
+          "title": "Hoy en la radio",
+          "start": "2026-12-31T02:05:00Z",
+          "end": "2026-12-31T03:00:00Z"
+        },
+        {
+          "title": "Radiograma medianoche",
+          "start": "2026-12-31T03:00:00Z",
+          "end": "2026-12-31T03:30:00Z"
+        },
+        {
+          "title": "El trasnoche de la radio",
+          "start": "2026-12-31T03:30:00Z",
+          "end": "2026-12-31T04:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T04:00:00Z",
+          "end": "2026-12-31T04:10:00Z"
+        },
+        {
+          "title": "El trasnoche de la radio",
+          "start": "2026-12-31T04:10:00Z",
+          "end": "2026-12-31T05:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T05:00:00Z",
+          "end": "2026-12-31T05:10:00Z"
+        },
+        {
+          "title": "El trasnoche de la radio",
+          "start": "2026-12-31T05:10:00Z",
+          "end": "2026-12-31T06:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T06:00:00Z",
+          "end": "2026-12-31T06:10:00Z"
+        },
+        {
+          "title": "El trasnoche de la radio",
+          "start": "2026-12-31T06:10:00Z",
+          "end": "2026-12-31T07:00:00Z"
+        },
+        {
+          "title": "El informador",
+          "start": "2026-12-31T07:00:00Z",
+          "end": "2026-12-31T07:10:00Z"
         }
       ]
     },
@@ -2139,46 +2259,6 @@
       "name": "NTV",
       "provider_id": "LCH4088",
       "programmes": [
-        {
-          "title": "Efecto N",
-          "start": "2026-12-28T20:30:00Z",
-          "end": "2026-12-28T23:00:00Z"
-        },
-        {
-          "title": "¿Qué sucede?",
-          "start": "2026-12-28T23:00:00Z",
-          "end": "2026-12-28T23:30:00Z"
-        },
-        {
-          "title": "Ideas Rompe-cráneos",
-          "start": "2026-12-28T23:30:00Z",
-          "end": "2026-12-29T00:00:00Z"
-        },
-        {
-          "title": "Chile conectado",
-          "start": "2026-12-29T00:00:00Z",
-          "end": "2026-12-29T01:00:00Z"
-        },
-        {
-          "title": "Mi lugar en el mundo",
-          "start": "2026-12-29T01:00:00Z",
-          "end": "2026-12-29T02:00:00Z"
-        },
-        {
-          "title": "Entrada Liberada",
-          "start": "2026-12-29T02:00:00Z",
-          "end": "2026-12-29T03:00:00Z"
-        },
-        {
-          "title": "Hora 25",
-          "start": "2026-12-29T03:00:00Z",
-          "end": "2026-12-29T03:10:00Z"
-        },
-        {
-          "title": "Cocina Lab",
-          "start": "2026-12-29T03:10:00Z",
-          "end": "2026-12-29T04:00:00Z"
-        },
         {
           "title": "Fuera del aire",
           "start": "2026-12-29T04:00:00Z",
@@ -2378,6 +2458,61 @@
           "title": "Humanos",
           "start": "2026-12-30T19:00:00Z",
           "end": "2026-12-30T19:30:00Z"
+        },
+        {
+          "title": "Academia de superhéroes",
+          "start": "2026-12-30T19:30:00Z",
+          "end": "2026-12-30T20:00:00Z"
+        },
+        {
+          "title": "Quique H detective",
+          "start": "2026-12-30T20:00:00Z",
+          "end": "2026-12-30T20:30:00Z"
+        },
+        {
+          "title": "Efecto N",
+          "start": "2026-12-30T20:30:00Z",
+          "end": "2026-12-30T23:00:00Z"
+        },
+        {
+          "title": "¿Qué sucede?",
+          "start": "2026-12-30T23:00:00Z",
+          "end": "2026-12-30T23:30:00Z"
+        },
+        {
+          "title": "Ideas Rompe-cráneos",
+          "start": "2026-12-30T23:30:00Z",
+          "end": "2026-12-31T00:00:00Z"
+        },
+        {
+          "title": "Chile conectado",
+          "start": "2026-12-31T00:00:00Z",
+          "end": "2026-12-31T00:30:00Z"
+        },
+        {
+          "title": "Hacedor de hambre patrimonial",
+          "start": "2026-12-31T00:30:00Z",
+          "end": "2026-12-31T01:30:00Z"
+        },
+        {
+          "title": "Tesoros naturales",
+          "start": "2026-12-31T01:30:00Z",
+          "end": "2026-12-31T02:30:00Z"
+        },
+        {
+          "title": "Nunca es late para aprender",
+          "start": "2026-12-31T02:30:00Z",
+          "end": "2026-12-31T03:10:00Z"
+        },
+        {
+          "title": "Hora 25",
+          "start": "2026-12-31T03:10:00Z",
+          "end": "2026-12-31T04:00:00Z"
+        },
+        {
+          "title": "Fuera del aire",
+          "start": "2026-12-31T04:00:00Z",
+          "end": "2026-12-31T09:00:00Z"
         }
       ]
     },
