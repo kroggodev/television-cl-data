@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "guide_schema_version": 1,
-  "generated_at": "2026-12-29T20:23:55Z",
+  "generated_at": "2026-12-30T07:06:19Z",
   "timezone": "America/Santiago",
   "channel_count": 16,
   "channels_with_programmes": 11,
-  "programme_count": 481,
+  "programme_count": 482,
   "files": {
     "epg.json": {
-      "bytes": 70685,
-      "sha256": "28d3086b24e7d80c74c0e03f840e9183130a0ebe65ba91a553a61d8603eccf33"
+      "bytes": 70818,
+      "sha256": "4202315a8ad7cf849e4aacd598493d2aeb2a5da888e5b8d1a8e59752c75bae8c"
     },
     "epg.xml": {
-      "bytes": 71745,
-      "sha256": "171f594921ec85c24b507d000327c66b3a8b3932fc50eda672e8792af713f378"
+      "bytes": 71883,
+      "sha256": "590334ee8f01464b43515e227d1b3bc629d85749939105f3f70ec117adec1443"
     },
     "epg.xml.gz": {
-      "bytes": 5417,
-      "sha256": "610a5eabc69b77e12ee8f8b530cbc1c48e5283c523c898a244aaa516c7ada6a5"
+      "bytes": 5526,
+      "sha256": "3e947667476e18f2590e4d97fbb2ed96b825232b83f7be341a5a8bbf901ea675"
     }
   }
 }
