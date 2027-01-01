@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "provider": "tecnocentro",
-  "generated_at": "2026-12-31T07:10:25Z",
+  "generated_at": "2027-01-01T07:31:45Z",
   "timezone": "America/Santiago",
   "channels": [
     {
@@ -9,76 +9,6 @@
       "name": "Canal 13",
       "provider_id": "LCH603",
       "programmes": [
-        {
-          "title": "Tu día",
-          "start": "2026-12-31T06:00:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "Infórmate en un 3x3",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Teletrece A.M.",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T10:50:00Z"
-        },
-        {
-          "title": "Tu día",
-          "start": "2026-12-31T10:50:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Teletrece tarde",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:20:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-31T18:20:00Z",
-          "end": "2026-12-31T18:30:00Z"
-        },
-        {
-          "title": "Búsqueda implacable 3",
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Alfombra Roja",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T22:30:00Z"
-        },
-        {
-          "title": "Qué dice Chile",
-          "start": "2026-12-31T22:30:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "Teletrece Noticias",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T01:05:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2027-01-01T01:05:00Z",
-          "end": "2027-01-01T01:15:00Z"
-        },
-        {
-          "title": "Especial Año Nuevo",
-          "start": "2027-01-01T01:15:00Z",
-          "end": "2027-01-01T03:15:00Z"
-        },
-        {
-          "title": "Especial Humor",
-          "start": "2027-01-01T03:15:00Z",
-          "end": "2027-01-01T04:30:00Z"
-        },
-        {
-          "title": "Mi abuelo es un peligro",
-          "start": "2027-01-01T04:30:00Z",
-          "end": "2027-01-01T06:05:00Z"
-        },
         {
           "title": "Alfombra Roja",
           "start": "2027-01-01T06:05:00Z",
@@ -163,6 +93,76 @@
           "title": "T13 en vivo",
           "start": "2027-01-02T05:30:00Z",
           "end": "2027-01-02T09:30:00Z"
+        },
+        {
+          "title": "La gracia de viajar",
+          "start": "2027-01-02T09:30:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "El crucero",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "T13 Finde",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Teletrece tarde",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T17:30:00Z"
+        },
+        {
+          "title": "Abre tus alas",
+          "start": "2027-01-02T17:30:00Z",
+          "end": "2027-01-02T19:30:00Z"
+        },
+        {
+          "title": "Mi Fiel Amigo: Una Aventura Inolvidable",
+          "start": "2027-01-02T19:30:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Lugares que hablan",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "Teletrece Noticias",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:10:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2027-01-03T01:10:00Z",
+          "end": "2027-01-03T01:20:00Z"
+        },
+        {
+          "title": "Lugares que hablan",
+          "start": "2027-01-03T01:20:00Z",
+          "end": "2027-01-03T03:05:00Z"
+        },
+        {
+          "title": "Biografías",
+          "start": "2027-01-03T03:05:00Z",
+          "end": "2027-01-03T04:25:00Z"
+        },
+        {
+          "title": "Only Comparini",
+          "start": "2027-01-03T04:25:00Z",
+          "end": "2027-01-03T05:25:00Z"
+        },
+        {
+          "title": "Qué dice el público",
+          "start": "2027-01-03T05:25:00Z",
+          "end": "2027-01-03T06:55:00Z"
+        },
+        {
+          "title": "T13 en vivo",
+          "start": "2027-01-03T06:55:00Z",
+          "end": "2027-01-03T09:40:00Z"
         }
       ]
     },
@@ -171,81 +171,6 @@
       "name": "Mega",
       "provider_id": "LCH865",
       "programmes": [
-        {
-          "title": "Meganoticias",
-          "start": "2026-12-31T07:00:00Z",
-          "end": "2026-12-31T08:45:00Z"
-        },
-        {
-          "title": "Meganoticias amanece",
-          "start": "2026-12-31T08:45:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Mucho gusto",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Meganoticias alerta",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T17:55:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-31T17:55:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "La hora de jugar",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T18:45:00Z"
-        },
-        {
-          "title": "Carmen Gloria: Fuerte y claro",
-          "start": "2026-12-31T18:45:00Z",
-          "end": "2026-12-31T19:45:00Z"
-        },
-        {
-          "title": "La Baronesa",
-          "start": "2026-12-31T19:45:00Z",
-          "end": "2026-12-31T20:20:00Z"
-        },
-        {
-          "title": "La Baronesa",
-          "start": "2026-12-31T20:20:00Z",
-          "end": "2026-12-31T21:15:00Z"
-        },
-        {
-          "title": "Dale play verano",
-          "start": "2026-12-31T21:15:00Z",
-          "end": "2026-12-31T22:30:00Z"
-        },
-        {
-          "title": "Previa Año Nuevo",
-          "start": "2026-12-31T22:30:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Meganoticias prime",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T00:45:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2027-01-01T00:45:00Z",
-          "end": "2027-01-01T00:50:00Z"
-        },
-        {
-          "title": "Año Nuevo Torre Entel 2027",
-          "start": "2027-01-01T00:50:00Z",
-          "end": "2027-01-01T03:30:00Z"
-        },
-        {
-          "title": "Reunión de superados",
-          "start": "2027-01-01T03:30:00Z",
-          "end": "2027-01-01T04:30:00Z"
-        },
         {
           "title": "Meganoticias",
           "start": "2027-01-01T04:30:00Z",
@@ -294,16 +219,6 @@
         {
           "title": "Detrás del muro",
           "start": "2027-01-02T01:10:00Z",
-          "end": "2027-01-02T01:30:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2027-01-02T01:30:00Z",
-          "end": "2027-01-02T02:35:00Z"
-        },
-        {
-          "title": "Casados con hijos",
-          "start": "2027-01-02T02:35:00Z",
           "end": "2027-01-02T03:30:00Z"
         },
         {
@@ -315,6 +230,71 @@
           "title": "Fuera del aire",
           "start": "2027-01-02T04:30:00Z",
           "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Meganoticias",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Meganoticias actualiza",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T17:40:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2027-01-02T17:40:00Z",
+          "end": "2027-01-02T17:45:00Z"
+        },
+        {
+          "title": "Mi humano y yo",
+          "start": "2027-01-02T17:45:00Z",
+          "end": "2027-01-02T19:00:00Z"
+        },
+        {
+          "title": "Mi villano favorito",
+          "start": "2027-01-02T19:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Acceso a lo nuestro : Escuela militar",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Detrás del muro : Lo mejor",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T23:20:00Z"
+        },
+        {
+          "title": "Meganoticias prime",
+          "start": "2027-01-02T23:20:00Z",
+          "end": "2027-01-03T01:05:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2027-01-03T01:05:00Z",
+          "end": "2027-01-03T01:10:00Z"
+        },
+        {
+          "title": "Coliseo de Selección",
+          "start": "2027-01-03T01:10:00Z",
+          "end": "2027-01-03T03:30:00Z"
+        },
+        {
+          "title": "Nuestras fiestas : La Fiesta del Reitimiento de Chancho de Queilen, Chiloé",
+          "start": "2027-01-03T03:30:00Z",
+          "end": "2027-01-03T04:30:00Z"
+        },
+        {
+          "title": "Viajando ando : Malasia",
+          "start": "2027-01-03T04:30:00Z",
+          "end": "2027-01-03T05:30:00Z"
+        },
+        {
+          "title": "Meganoticias",
+          "start": "2027-01-03T05:30:00Z",
+          "end": "2027-01-03T11:00:00Z"
         }
       ]
     },
@@ -323,61 +303,6 @@
       "name": "Chilevisión",
       "provider_id": "LCH629",
       "programmes": [
-        {
-          "title": "Programación trasnoche",
-          "start": "2026-12-31T06:00:00Z",
-          "end": "2026-12-31T08:30:00Z"
-        },
-        {
-          "title": "Primera página",
-          "start": "2026-12-31T08:30:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Contigo CHV Noticias A.M.",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Contigo en la mañana",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Chilevisión noticias tarde",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:30:00Z"
-        },
-        {
-          "title": "Contigo en directo",
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Plan perfecto",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Chilevisión noticias central",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "title": "Especial Humor",
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T04:00:00Z"
-        },
-        {
-          "title": "Espiando la casa",
-          "start": "2027-01-01T04:00:00Z",
-          "end": "2027-01-01T05:00:00Z"
-        },
-        {
-          "title": "Traicionada",
-          "start": "2027-01-01T05:00:00Z",
-          "end": "2027-01-01T06:00:00Z"
-        },
         {
           "title": "Programación trasnoche",
           "start": "2027-01-01T06:00:00Z",
@@ -427,6 +352,66 @@
           "title": "Programación trasnoche",
           "start": "2027-01-02T05:00:00Z",
           "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "Sabingo A.M.",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "CHV futuro",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Primera página",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T11:30:00Z"
+        },
+        {
+          "title": "7 días",
+          "start": "2027-01-02T11:30:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Chilevisión noticias tarde",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "Sabingo",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Sabingo",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T23:30:00Z"
+        },
+        {
+          "title": "Chilevisión noticias central",
+          "start": "2027-01-02T23:30:00Z",
+          "end": "2027-01-03T01:30:00Z"
+        },
+        {
+          "title": "Divina comida: Desafío duplas",
+          "start": "2027-01-03T01:30:00Z",
+          "end": "2027-01-03T03:45:00Z"
+        },
+        {
+          "title": "Espiando la casa",
+          "start": "2027-01-03T03:45:00Z",
+          "end": "2027-01-03T04:00:00Z"
+        },
+        {
+          "title": "La divina comida : De selección",
+          "start": "2027-01-03T04:00:00Z",
+          "end": "2027-01-03T06:00:00Z"
+        },
+        {
+          "title": "Programación trasnoche",
+          "start": "2027-01-03T06:00:00Z",
+          "end": "2027-01-03T08:30:00Z"
         }
       ]
     },
@@ -435,91 +420,6 @@
       "name": "TVN",
       "provider_id": "LCH1227",
       "programmes": [
-        {
-          "title": "El Medio Día",
-          "start": "2026-12-31T06:15:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "Hora 24",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T08:30:00Z"
-        },
-        {
-          "title": "Previa 24",
-          "start": "2026-12-31T08:30:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "24 horas tu mañana",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Buenos días a todos",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "El Medio Día",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "24 horas al día",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "Sucupira",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T19:15:00Z"
-        },
-        {
-          "title": "La promesa",
-          "start": "2026-12-31T19:15:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Caso cerrado",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T22:00:00Z"
-        },
-        {
-          "title": "¡Ahora caigo!",
-          "start": "2026-12-31T22:00:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T01:55:00Z"
-        },
-        {
-          "title": "TV Tiempo",
-          "start": "2027-01-01T01:55:00Z",
-          "end": "2027-01-01T02:00:00Z"
-        },
-        {
-          "title": "Bienvenido 2027 : En vivo",
-          "start": "2027-01-01T02:00:00Z",
-          "end": "2027-01-01T03:30:00Z"
-        },
-        {
-          "title": "Un año más",
-          "start": "2027-01-01T03:30:00Z",
-          "end": "2027-01-01T05:30:00Z"
-        },
-        {
-          "title": "TV tiempo final",
-          "start": "2027-01-01T05:30:00Z",
-          "end": "2027-01-01T06:15:00Z"
-        },
-        {
-          "title": "El día menos pensado",
-          "start": "2027-01-01T06:15:00Z",
-          "end": "2027-01-01T07:30:00Z"
-        },
         {
           "title": "El Cuento del Tío",
           "start": "2027-01-01T07:30:00Z",
@@ -614,6 +514,96 @@
           "title": "La Vida Es una Lotería",
           "start": "2027-01-02T07:00:00Z",
           "end": "2027-01-02T08:00:00Z"
+        },
+        {
+          "title": "La Vida Es una Lotería",
+          "start": "2027-01-02T08:00:00Z",
+          "end": "2027-01-02T09:15:00Z"
+        },
+        {
+          "title": "Frutos del país",
+          "start": "2027-01-02T09:15:00Z",
+          "end": "2027-01-02T10:45:00Z"
+        },
+        {
+          "title": "Chilenos de norte a sur",
+          "start": "2027-01-02T10:45:00Z",
+          "end": "2027-01-02T12:30:00Z"
+        },
+        {
+          "title": "El Chavo del ocho",
+          "start": "2027-01-02T12:30:00Z",
+          "end": "2027-01-02T13:45:00Z"
+        },
+        {
+          "title": "La pequeña casa en la pradera",
+          "start": "2027-01-02T13:45:00Z",
+          "end": "2027-01-02T16:30:00Z"
+        },
+        {
+          "title": "24 horas al día",
+          "start": "2027-01-02T16:30:00Z",
+          "end": "2027-01-02T18:30:00Z"
+        },
+        {
+          "title": "La llave mágica",
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T20:15:00Z"
+        },
+        {
+          "title": "Jumanji",
+          "start": "2027-01-02T20:15:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Rampage: Devastación",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "24 horas central",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:30:00Z"
+        },
+        {
+          "title": "TV Tiempo",
+          "start": "2027-01-03T01:30:00Z",
+          "end": "2027-01-03T01:35:00Z"
+        },
+        {
+          "title": "Rascacielos: Rescate en las alturas",
+          "start": "2027-01-03T01:35:00Z",
+          "end": "2027-01-03T03:15:00Z"
+        },
+        {
+          "title": "El día menos pensado",
+          "start": "2027-01-03T03:15:00Z",
+          "end": "2027-01-03T04:00:00Z"
+        },
+        {
+          "title": "El día menos pensado",
+          "start": "2027-01-03T04:00:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "TV tiempo final",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T05:15:00Z"
+        },
+        {
+          "title": "El Cuento del Tío",
+          "start": "2027-01-03T05:15:00Z",
+          "end": "2027-01-03T06:00:00Z"
+        },
+        {
+          "title": "El Cuento del Tío",
+          "start": "2027-01-03T06:00:00Z",
+          "end": "2027-01-03T07:00:00Z"
+        },
+        {
+          "title": "La Vida Es una Lotería",
+          "start": "2027-01-03T07:00:00Z",
+          "end": "2027-01-03T08:00:00Z"
         }
       ]
     },
@@ -622,96 +612,6 @@
       "name": "La Red",
       "provider_id": "LCH1202",
       "programmes": [
-        {
-          "title": "Fuera del aire",
-          "start": "2026-12-31T03:00:00Z",
-          "end": "2026-12-31T10:00:00Z"
-        },
-        {
-          "title": "Problemas y soluciones",
-          "start": "2026-12-31T10:00:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Guinness World Records",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T12:00:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T12:00:00Z",
-          "end": "2026-12-31T13:00:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T13:00:00Z",
-          "end": "2026-12-31T13:30:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T13:30:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T14:30:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T14:30:00Z",
-          "end": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "Programa pagado",
-          "start": "2026-12-31T15:00:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Plaza Sésamo",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T16:30:00Z"
-        },
-        {
-          "title": "Al fondo hay sitio",
-          "start": "2026-12-31T16:30:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "De vuelta al barrio",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T20:00:00Z"
-        },
-        {
-          "title": "Nazaré",
-          "start": "2026-12-31T20:00:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Las muñecas de la mafia 2",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T21:30:00Z"
-        },
-        {
-          "title": "Hudson & Rex",
-          "start": "2026-12-31T21:30:00Z",
-          "end": "2026-12-31T22:30:00Z"
-        },
-        {
-          "title": "El tesoro",
-          "start": "2026-12-31T22:30:00Z",
-          "end": "2026-12-31T23:45:00Z"
-        },
-        {
-          "title": "Into the Badlands",
-          "start": "2026-12-31T23:45:00Z",
-          "end": "2027-01-01T01:00:00Z"
-        },
-        {
-          "title": "Película",
-          "start": "2027-01-01T01:00:00Z",
-          "end": "2027-01-01T03:00:00Z"
-        },
         {
           "title": "Fuera del aire",
           "start": "2027-01-01T03:00:00Z",
@@ -806,6 +706,101 @@
           "title": "Fuera del aire",
           "start": "2027-01-02T03:00:00Z",
           "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "Problemas y soluciones",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Guinness World Records",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T11:30:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T11:30:00Z",
+          "end": "2027-01-02T12:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T12:00:00Z",
+          "end": "2027-01-02T13:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T13:00:00Z",
+          "end": "2027-01-02T13:30:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T13:30:00Z",
+          "end": "2027-01-02T14:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T14:00:00Z",
+          "end": "2027-01-02T14:30:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T14:30:00Z",
+          "end": "2027-01-02T15:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T15:00:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T17:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T17:00:00Z",
+          "end": "2027-01-02T17:30:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T17:30:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "Programa pagado",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T23:00:00Z"
+        },
+        {
+          "title": "Los impostores",
+          "start": "2027-01-02T23:00:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "Rookie Blue",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:00:00Z"
+        },
+        {
+          "title": "Vikingos",
+          "start": "2027-01-03T01:00:00Z",
+          "end": "2027-01-03T02:00:00Z"
+        },
+        {
+          "title": "Raíces",
+          "start": "2027-01-03T02:00:00Z",
+          "end": "2027-01-03T03:00:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-03T03:00:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "Fuera del aire",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T10:00:00Z"
         }
       ]
     },
@@ -814,151 +809,6 @@
       "name": "TV+",
       "provider_id": "LCH650",
       "programmes": [
-        {
-          "title": "Ya no estoy pa' eso",
-          "start": "2026-12-31T07:00:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "Pachamama, madre Tierra",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T08:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T08:30:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T09:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T09:30:00Z",
-          "end": "2026-12-31T10:00:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T10:00:00Z",
-          "end": "2026-12-31T10:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T10:30:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T11:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T11:30:00Z",
-          "end": "2026-12-31T12:00:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T12:00:00Z",
-          "end": "2026-12-31T12:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T12:30:00Z",
-          "end": "2026-12-31T13:00:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T13:00:00Z",
-          "end": "2026-12-31T13:30:00Z"
-        },
-        {
-          "title": "Swiss Nature Labs",
-          "start": "2026-12-31T13:30:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "Vagamundo",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T14:30:00Z"
-        },
-        {
-          "title": "Sabores sin límites",
-          "start": "2026-12-31T14:30:00Z",
-          "end": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "TV más cerca",
-          "start": "2026-12-31T15:00:00Z",
-          "end": "2026-12-31T15:30:00Z"
-        },
-        {
-          "title": "No es lo mismo",
-          "start": "2026-12-31T15:30:00Z",
-          "end": "2026-12-31T17:30:00Z"
-        },
-        {
-          "title": "TV más cerca",
-          "start": "2026-12-31T17:30:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "Se puso bueno",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T20:00:00Z"
-        },
-        {
-          "title": "Tal cual",
-          "start": "2026-12-31T20:00:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Los secretos de...",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T21:00:00Z"
-        },
-        {
-          "title": "No es lo mismo",
-          "start": "2026-12-31T21:00:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Se puso bueno",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T00:30:00Z"
-        },
-        {
-          "title": "Infieles",
-          "start": "2027-01-01T00:30:00Z",
-          "end": "2027-01-01T01:00:00Z"
-        },
-        {
-          "title": "Tal cual",
-          "start": "2027-01-01T01:00:00Z",
-          "end": "2027-01-01T02:30:00Z"
-        },
-        {
-          "title": "Infieles",
-          "start": "2027-01-01T02:30:00Z",
-          "end": "2027-01-01T03:00:00Z"
-        },
-        {
-          "title": "Bailable TV+",
-          "start": "2027-01-01T03:00:00Z",
-          "end": "2027-01-01T05:00:00Z"
-        },
-        {
-          "title": "Pachamama y Putumayo",
-          "start": "2027-01-01T05:00:00Z",
-          "end": "2027-01-01T05:30:00Z"
-        },
-        {
-          "title": "Tal cual",
-          "start": "2027-01-01T05:30:00Z",
-          "end": "2027-01-01T07:00:00Z"
-        },
         {
           "title": "DTE",
           "start": "2027-01-01T07:00:00Z",
@@ -1108,6 +958,161 @@
           "title": "DTE",
           "start": "2027-01-02T07:00:00Z",
           "end": "2027-01-02T08:00:00Z"
+        },
+        {
+          "title": "Pachamama, madre Tierra",
+          "start": "2027-01-02T08:00:00Z",
+          "end": "2027-01-02T08:30:00Z"
+        },
+        {
+          "title": "Los secretos de...",
+          "start": "2027-01-02T08:30:00Z",
+          "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T09:30:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T09:30:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T10:30:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T10:30:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T11:30:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T11:30:00Z",
+          "end": "2027-01-02T12:00:00Z"
+        },
+        {
+          "title": "Agenda agrícola",
+          "start": "2027-01-02T12:00:00Z",
+          "end": "2027-01-02T13:00:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T13:00:00Z",
+          "end": "2027-01-02T13:30:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T13:30:00Z",
+          "end": "2027-01-02T14:00:00Z"
+        },
+        {
+          "title": "La hora de innovar",
+          "start": "2027-01-02T14:00:00Z",
+          "end": "2027-01-02T15:00:00Z"
+        },
+        {
+          "title": "Pachamama y Putumayo",
+          "start": "2027-01-02T15:00:00Z",
+          "end": "2027-01-02T15:30:00Z"
+        },
+        {
+          "title": "Sabores sin límites",
+          "start": "2027-01-02T15:30:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Agenda agrícola",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T17:00:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T17:00:00Z",
+          "end": "2027-01-02T17:30:00Z"
+        },
+        {
+          "title": "Swiss Nature Labs",
+          "start": "2027-01-02T17:30:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "TV más cerca",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T19:00:00Z"
+        },
+        {
+          "title": "Estilo Chic",
+          "start": "2027-01-02T19:00:00Z",
+          "end": "2027-01-02T20:00:00Z"
+        },
+        {
+          "title": "Vagamundo",
+          "start": "2027-01-02T20:00:00Z",
+          "end": "2027-01-02T20:30:00Z"
+        },
+        {
+          "title": "Tejedoras de Camiña",
+          "start": "2027-01-02T20:30:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Tal cual : Tal cual, lo mejor",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T21:30:00Z"
+        },
+        {
+          "title": "Liga andina",
+          "start": "2027-01-02T21:30:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Sabores sin límites",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T23:00:00Z"
+        },
+        {
+          "title": "Se puso bueno",
+          "start": "2027-01-02T23:00:00Z",
+          "end": "2027-01-03T00:30:00Z"
+        },
+        {
+          "title": "DTE",
+          "start": "2027-01-03T00:30:00Z",
+          "end": "2027-01-03T01:00:00Z"
+        },
+        {
+          "title": "Tal cual : Tal cual, lo mejor",
+          "start": "2027-01-03T01:00:00Z",
+          "end": "2027-01-03T02:30:00Z"
+        },
+        {
+          "title": "DTE",
+          "start": "2027-01-03T02:30:00Z",
+          "end": "2027-01-03T03:30:00Z"
+        },
+        {
+          "title": "Algo Personal",
+          "start": "2027-01-03T03:30:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "Tal cual : Tal cual, lo mejor",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T06:30:00Z"
+        },
+        {
+          "title": "Se puso bueno",
+          "start": "2027-01-03T06:30:00Z",
+          "end": "2027-01-03T08:00:00Z"
         }
       ]
     },
@@ -1116,156 +1121,6 @@
       "name": "TVN 24 Horas",
       "provider_id": "LCH2180",
       "programmes": [
-        {
-          "title": "24 horas a la hora",
-          "start": "2026-12-31T06:45:00Z",
-          "end": "2026-12-31T07:30:00Z"
-        },
-        {
-          "title": "24 horas deportes",
-          "start": "2026-12-31T07:30:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "Hora 24",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T08:30:00Z"
-        },
-        {
-          "title": "Previa 24",
-          "start": "2026-12-31T08:30:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T11:15:00Z"
-        },
-        {
-          "title": "DW analiza",
-          "start": "2026-12-31T11:15:00Z",
-          "end": "2026-12-31T11:30:00Z"
-        },
-        {
-          "title": "Mañana informativa",
-          "start": "2026-12-31T11:30:00Z",
-          "end": "2026-12-31T13:45:00Z"
-        },
-        {
-          "title": "Escena 24",
-          "start": "2026-12-31T13:45:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "Mañana informativa",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T15:30:00Z"
-        },
-        {
-          "title": "Vía pública",
-          "start": "2026-12-31T15:30:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "24 Cuadros",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T18:15:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2026-12-31T18:15:00Z",
-          "end": "2026-12-31T18:30:00Z"
-        },
-        {
-          "title": "Reporte minero y energético",
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "Noticias 24",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T21:00:00Z"
-        },
-        {
-          "title": "Noticias 24",
-          "start": "2026-12-31T21:00:00Z",
-          "end": "2026-12-31T22:00:00Z"
-        },
-        {
-          "title": "Noticias 24",
-          "start": "2026-12-31T22:00:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "24 horas deportes",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "24 horas central",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T01:45:00Z"
-        },
-        {
-          "title": "Conciencia 24-7",
-          "start": "2027-01-01T01:45:00Z",
-          "end": "2027-01-01T02:00:00Z"
-        },
-        {
-          "title": "Bienvenido 2027",
-          "start": "2027-01-01T02:00:00Z",
-          "end": "2027-01-01T04:00:00Z"
-        },
-        {
-          "title": "Entrevistas 24",
-          "start": "2027-01-01T04:00:00Z",
-          "end": "2027-01-01T04:15:00Z"
-        },
-        {
-          "title": "Conciencia 24-7",
-          "start": "2027-01-01T04:15:00Z",
-          "end": "2027-01-01T04:30:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2027-01-01T04:30:00Z",
-          "end": "2027-01-01T05:00:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2027-01-01T05:00:00Z",
-          "end": "2027-01-01T05:30:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2027-01-01T05:30:00Z",
-          "end": "2027-01-01T06:15:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2027-01-01T06:15:00Z",
-          "end": "2027-01-01T06:45:00Z"
-        },
-        {
-          "title": "24 horas a la hora",
-          "start": "2027-01-01T06:45:00Z",
-          "end": "2027-01-01T07:30:00Z"
-        },
         {
           "title": "24 horas deportes",
           "start": "2027-01-01T07:30:00Z",
@@ -1495,6 +1350,166 @@
           "title": "24 horas a la hora",
           "start": "2027-01-02T06:45:00Z",
           "end": "2027-01-02T07:15:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T07:15:00Z",
+          "end": "2027-01-02T07:45:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T07:45:00Z",
+          "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T09:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T09:30:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T10:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T10:30:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Reporte agrícola",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T11:30:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T11:30:00Z",
+          "end": "2027-01-02T14:00:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T14:00:00Z",
+          "end": "2027-01-02T18:30:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T19:30:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T19:30:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Será anunciado",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T22:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-02T22:30:00Z",
+          "end": "2027-01-02T23:00:00Z"
+        },
+        {
+          "title": "Economía DW",
+          "start": "2027-01-02T23:00:00Z",
+          "end": "2027-01-02T23:15:00Z"
+        },
+        {
+          "title": "Entrevistas 24",
+          "start": "2027-01-02T23:15:00Z",
+          "end": "2027-01-02T23:30:00Z"
+        },
+        {
+          "title": "24 horas deportes",
+          "start": "2027-01-02T23:30:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "24 horas central",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:30:00Z"
+        },
+        {
+          "title": "24 Cuadros",
+          "start": "2027-01-03T01:30:00Z",
+          "end": "2027-01-03T01:45:00Z"
+        },
+        {
+          "title": "Entrevistas 24",
+          "start": "2027-01-03T01:45:00Z",
+          "end": "2027-01-03T02:00:00Z"
+        },
+        {
+          "title": "Conciencia 24-7",
+          "start": "2027-01-03T02:00:00Z",
+          "end": "2027-01-03T02:15:00Z"
+        },
+        {
+          "title": "DW analiza",
+          "start": "2027-01-03T02:15:00Z",
+          "end": "2027-01-03T02:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T02:30:00Z",
+          "end": "2027-01-03T03:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T03:00:00Z",
+          "end": "2027-01-03T03:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T03:30:00Z",
+          "end": "2027-01-03T04:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T04:00:00Z",
+          "end": "2027-01-03T04:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T04:30:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T05:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T05:30:00Z",
+          "end": "2027-01-03T06:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T06:00:00Z",
+          "end": "2027-01-03T06:30:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T06:30:00Z",
+          "end": "2027-01-03T07:00:00Z"
+        },
+        {
+          "title": "24 horas a la hora",
+          "start": "2027-01-03T07:00:00Z",
+          "end": "2027-01-03T07:30:00Z"
         }
       ]
     },
@@ -1503,126 +1518,6 @@
       "name": "CHV Noticias",
       "provider_id": "LCH7017",
       "programmes": [
-        {
-          "title": "Chilevisión noticias central",
-          "start": "2026-12-31T06:00:00Z",
-          "end": "2026-12-31T08:30:00Z"
-        },
-        {
-          "title": "Primera página",
-          "start": "2026-12-31T08:30:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Primera página",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T09:30:00Z"
-        },
-        {
-          "title": "CHV Noticias A.M.",
-          "start": "2026-12-31T09:30:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "CHV Noticias en la mañana",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T12:30:00Z"
-        },
-        {
-          "title": "CHV Noticias A.M.",
-          "start": "2026-12-31T12:30:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "CHV Noticias tarde",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:30:00Z"
-        },
-        {
-          "title": "Reportajes: CHV Noticias",
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T20:00:00Z"
-        },
-        {
-          "title": "Hoy en el mundo",
-          "start": "2026-12-31T20:00:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Avance CHV noticias PM",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T21:00:00Z"
-        },
-        {
-          "title": "Deportes en CHV Noticias",
-          "start": "2026-12-31T21:00:00Z",
-          "end": "2026-12-31T21:30:00Z"
-        },
-        {
-          "title": "CHV Noticias PM",
-          "start": "2026-12-31T21:30:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Chilevisión noticias central",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T01:00:00Z"
-        },
-        {
-          "title": "Reportajes: CHV Noticias",
-          "start": "2027-01-01T01:00:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "title": "Hoy en el mundo",
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T02:00:00Z"
-        },
-        {
-          "title": "Bolsillo CHV",
-          "start": "2027-01-01T02:00:00Z",
-          "end": "2027-01-01T03:00:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T03:00:00Z",
-          "end": "2027-01-01T03:30:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T03:30:00Z",
-          "end": "2027-01-01T04:00:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T04:00:00Z",
-          "end": "2027-01-01T04:30:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T04:30:00Z",
-          "end": "2027-01-01T05:30:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T05:30:00Z",
-          "end": "2027-01-01T06:00:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T06:00:00Z",
-          "end": "2027-01-01T06:30:00Z"
-        },
-        {
-          "title": "El año en una semana",
-          "start": "2027-01-01T06:30:00Z",
-          "end": "2027-01-01T07:00:00Z"
-        },
         {
           "title": "Bolsillo CHV",
           "start": "2027-01-01T07:00:00Z",
@@ -1772,6 +1667,121 @@
           "title": "Bolsillo CHV",
           "start": "2027-01-02T07:00:00Z",
           "end": "2027-01-02T08:00:00Z"
+        },
+        {
+          "title": "Reportajes: CHV Noticias",
+          "start": "2027-01-02T08:00:00Z",
+          "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "La entrevista de Macarena Pizarro",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T09:30:00Z"
+        },
+        {
+          "title": "La entrevista de Daniel Matamala",
+          "start": "2027-01-02T09:30:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "Bolsillo CHV",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Primera página",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T11:30:00Z"
+        },
+        {
+          "title": "Siete días",
+          "start": "2027-01-02T11:30:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "CHV Noticias tarde",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "Reportajes: CHV Noticias",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T18:30:00Z"
+        },
+        {
+          "title": "CHV futuro",
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T19:30:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2027-01-02T19:30:00Z",
+          "end": "2027-01-02T20:00:00Z"
+        },
+        {
+          "title": "Bolsillo CHV",
+          "start": "2027-01-02T20:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "CHV Noticias te ayuda",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T21:30:00Z"
+        },
+        {
+          "title": "Hoy en el mundo: Resumen semanal",
+          "start": "2027-01-02T21:30:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Pelota al piso",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T22:30:00Z"
+        },
+        {
+          "title": "CHV futuro",
+          "start": "2027-01-02T22:30:00Z",
+          "end": "2027-01-02T23:30:00Z"
+        },
+        {
+          "title": "CHV Noticias Central",
+          "start": "2027-01-02T23:30:00Z",
+          "end": "2027-01-03T01:30:00Z"
+        },
+        {
+          "title": "La entrevista de Daniel Matamala",
+          "start": "2027-01-03T01:30:00Z",
+          "end": "2027-01-03T02:00:00Z"
+        },
+        {
+          "title": "Reportajes: CHV Noticias",
+          "start": "2027-01-03T02:00:00Z",
+          "end": "2027-01-03T03:00:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2027-01-03T03:00:00Z",
+          "end": "2027-01-03T04:00:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2027-01-03T04:00:00Z",
+          "end": "2027-01-03T05:30:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2027-01-03T05:30:00Z",
+          "end": "2027-01-03T06:00:00Z"
+        },
+        {
+          "title": "El año en una semana",
+          "start": "2027-01-03T06:00:00Z",
+          "end": "2027-01-03T07:00:00Z"
+        },
+        {
+          "title": "Bolsillo CHV",
+          "start": "2027-01-03T07:00:00Z",
+          "end": "2027-01-03T08:00:00Z"
         }
       ]
     },
@@ -1780,131 +1790,6 @@
       "name": "T13",
       "provider_id": "LCH6525",
       "programmes": [
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-31T07:00:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "Infórmate en un 3x3",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Teletrece A.M.",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T10:50:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-31T10:50:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "La mañana en vivo",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T12:00:00Z"
-        },
-        {
-          "title": "Vivo AM",
-          "start": "2026-12-31T12:00:00Z",
-          "end": "2026-12-31T14:30:00Z"
-        },
-        {
-          "title": "Mercado en vivo",
-          "start": "2026-12-31T14:30:00Z",
-          "end": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-31T15:00:00Z",
-          "end": "2026-12-31T15:30:00Z"
-        },
-        {
-          "title": "Entretiempo",
-          "start": "2026-12-31T15:30:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Teletrece tarde",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T18:30:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2026-12-31T18:30:00Z",
-          "end": "2026-12-31T18:40:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2026-12-31T18:40:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "T13 en vivo",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T22:00:00Z"
-        },
-        {
-          "title": "Conexión Europa",
-          "start": "2026-12-31T22:00:00Z",
-          "end": "2026-12-31T22:30:00Z"
-        },
-        {
-          "title": "Estamos en vivo",
-          "start": "2026-12-31T22:30:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Micrófono abierto",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "Teletrece Noticias",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T01:05:00Z"
-        },
-        {
-          "title": "El tiempo",
-          "start": "2027-01-01T01:05:00Z",
-          "end": "2027-01-01T01:15:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2027-01-01T01:15:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "title": "Micrófono abierto",
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T02:30:00Z"
-        },
-        {
-          "title": "Informe T13",
-          "start": "2027-01-01T02:30:00Z",
-          "end": "2027-01-01T04:00:00Z"
-        },
-        {
-          "title": "En primera fila",
-          "start": "2027-01-01T04:00:00Z",
-          "end": "2027-01-01T04:30:00Z"
-        },
-        {
-          "title": "#Emprendedores",
-          "start": "2027-01-01T04:30:00Z",
-          "end": "2027-01-01T05:00:00Z"
-        },
-        {
-          "title": "Conversaciones T13",
-          "start": "2027-01-01T05:00:00Z",
-          "end": "2027-01-01T06:00:00Z"
-        },
-        {
-          "title": "Informe T13",
-          "start": "2027-01-01T06:00:00Z",
-          "end": "2027-01-01T07:00:00Z"
-        },
         {
           "title": "Conversaciones T13",
           "start": "2027-01-01T07:00:00Z",
@@ -2054,6 +1939,141 @@
           "title": "El Mundo Hoy",
           "start": "2027-01-02T07:00:00Z",
           "end": "2027-01-02T07:30:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2027-01-02T07:30:00Z",
+          "end": "2027-01-02T08:00:00Z"
+        },
+        {
+          "title": "Transmisión conjunta 13",
+          "start": "2027-01-02T08:00:00Z",
+          "end": "2027-01-02T09:30:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2027-01-02T09:30:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T10:30:00Z"
+        },
+        {
+          "title": "Más 100cia",
+          "start": "2027-01-02T10:30:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "T13 Finde",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T16:00:00Z"
+        },
+        {
+          "title": "Teletrece tarde",
+          "start": "2027-01-02T16:00:00Z",
+          "end": "2027-01-02T17:00:00Z"
+        },
+        {
+          "title": "El Mundo Hoy",
+          "start": "2027-01-02T17:00:00Z",
+          "end": "2027-01-02T17:30:00Z"
+        },
+        {
+          "title": "Más 100cia",
+          "start": "2027-01-02T17:30:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T18:30:00Z"
+        },
+        {
+          "title": "Vida y salud",
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T19:00:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2027-01-02T19:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Carlo cocina, vive sustentable",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T22:30:00Z"
+        },
+        {
+          "title": "Mercado en vivo",
+          "start": "2027-01-02T22:30:00Z",
+          "end": "2027-01-02T23:00:00Z"
+        },
+        {
+          "title": "#Emprendedores",
+          "start": "2027-01-02T23:00:00Z",
+          "end": "2027-01-02T23:30:00Z"
+        },
+        {
+          "title": "Conexión Europa",
+          "start": "2027-01-02T23:30:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "Teletrece Noticias",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:10:00Z"
+        },
+        {
+          "title": "El tiempo",
+          "start": "2027-01-03T01:10:00Z",
+          "end": "2027-01-03T01:20:00Z"
+        },
+        {
+          "title": "Herencia popular",
+          "start": "2027-01-03T01:20:00Z",
+          "end": "2027-01-03T02:30:00Z"
+        },
+        {
+          "title": "Chile Lindo",
+          "start": "2027-01-03T02:30:00Z",
+          "end": "2027-01-03T03:30:00Z"
+        },
+        {
+          "title": "Reportajes",
+          "start": "2027-01-03T03:30:00Z",
+          "end": "2027-01-03T04:30:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2027-01-03T04:30:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T06:00:00Z"
+        },
+        {
+          "title": "Mercado en vivo",
+          "start": "2027-01-03T06:00:00Z",
+          "end": "2027-01-03T06:30:00Z"
+        },
+        {
+          "title": "Conversaciones T13",
+          "start": "2027-01-03T06:30:00Z",
+          "end": "2027-01-03T07:00:00Z"
+        },
+        {
+          "title": "Informe T13",
+          "start": "2027-01-03T07:00:00Z",
+          "end": "2027-01-03T08:00:00Z"
         }
       ]
     },
@@ -2062,141 +2082,6 @@
       "name": "Bío Bío TV",
       "provider_id": "LCH7298",
       "programmes": [
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-31T07:10:00Z",
-          "end": "2026-12-31T08:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T08:00:00Z",
-          "end": "2026-12-31T08:10:00Z"
-        },
-        {
-          "title": "El trasnoche de la radio",
-          "start": "2026-12-31T08:10:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Radiograma matinal",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T13:10:00Z"
-        },
-        {
-          "title": "Expreso Bío Bío",
-          "start": "2026-12-31T13:10:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T14:10:00Z"
-        },
-        {
-          "title": "Expreso Bío Bío",
-          "start": "2026-12-31T14:10:00Z",
-          "end": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T15:00:00Z",
-          "end": "2026-12-31T15:10:00Z"
-        },
-        {
-          "title": "Expreso Bío Bío",
-          "start": "2026-12-31T15:10:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Radiograma mediodía",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T17:10:00Z"
-        },
-        {
-          "title": "Expreso PM",
-          "start": "2026-12-31T17:10:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T18:10:00Z"
-        },
-        {
-          "title": "Nada está dicho",
-          "start": "2026-12-31T18:10:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T19:10:00Z"
-        },
-        {
-          "title": "Nada está dicho",
-          "start": "2026-12-31T19:10:00Z",
-          "end": "2026-12-31T20:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2026-12-31T20:00:00Z",
-          "end": "2026-12-31T20:10:00Z"
-        },
-        {
-          "title": "Nada está dicho",
-          "start": "2026-12-31T20:10:00Z",
-          "end": "2026-12-31T21:00:00Z"
-        },
-        {
-          "title": "Radiograma noche",
-          "start": "2026-12-31T21:00:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "Causa y efecto",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2026-12-31T23:15:00Z"
-        },
-        {
-          "title": "Tema del día",
-          "start": "2026-12-31T23:15:00Z",
-          "end": "2026-12-31T23:30:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2026-12-31T23:30:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T00:05:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2027-01-01T00:05:00Z",
-          "end": "2027-01-01T01:00:00Z"
-        },
-        {
-          "title": "El informador",
-          "start": "2027-01-01T01:00:00Z",
-          "end": "2027-01-01T01:10:00Z"
-        },
-        {
-          "title": "Hoy en la radio",
-          "start": "2027-01-01T01:10:00Z",
-          "end": "2027-01-01T01:30:00Z"
-        },
-        {
-          "title": "La entrevista de Tomás Mosciatti",
-          "start": "2027-01-01T01:30:00Z",
-          "end": "2027-01-01T02:00:00Z"
-        },
-        {
-          "title": "Los inestables",
-          "start": "2027-01-01T02:00:00Z",
-          "end": "2027-01-01T05:00:00Z"
-        },
         {
           "title": "Bio Bio TV",
           "start": "2027-01-01T05:00:00Z",
@@ -2231,6 +2116,36 @@
           "title": "Bio Bio TV",
           "start": "2027-01-02T05:00:00Z",
           "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T13:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-02T13:00:00Z",
+          "end": "2027-01-02T17:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-02T17:00:00Z",
+          "end": "2027-01-02T21:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-02T21:00:00Z",
+          "end": "2027-01-03T01:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-03T01:00:00Z",
+          "end": "2027-01-03T05:00:00Z"
+        },
+        {
+          "title": "Bio Bio TV",
+          "start": "2027-01-03T05:00:00Z",
+          "end": "2027-01-03T09:00:00Z"
         }
       ]
     },
@@ -2239,131 +2154,6 @@
       "name": "NTV",
       "provider_id": "LCH4088",
       "programmes": [
-        {
-          "title": "Fuera del aire",
-          "start": "2026-12-31T04:00:00Z",
-          "end": "2026-12-31T09:00:00Z"
-        },
-        {
-          "title": "Canciones NTV",
-          "start": "2026-12-31T09:00:00Z",
-          "end": "2026-12-31T10:00:00Z"
-        },
-        {
-          "title": "El payaso Plim Plim",
-          "start": "2026-12-31T10:00:00Z",
-          "end": "2026-12-31T10:30:00Z"
-        },
-        {
-          "title": "Mi perro Chocolo",
-          "start": "2026-12-31T10:30:00Z",
-          "end": "2026-12-31T11:00:00Z"
-        },
-        {
-          "title": "Bluey",
-          "start": "2026-12-31T11:00:00Z",
-          "end": "2026-12-31T11:30:00Z"
-        },
-        {
-          "title": "Guitarra y Tambor",
-          "start": "2026-12-31T11:30:00Z",
-          "end": "2026-12-31T12:30:00Z"
-        },
-        {
-          "title": "Momonsters",
-          "start": "2026-12-31T12:30:00Z",
-          "end": "2026-12-31T13:00:00Z"
-        },
-        {
-          "title": "Bluey",
-          "start": "2026-12-31T13:00:00Z",
-          "end": "2026-12-31T14:00:00Z"
-        },
-        {
-          "title": "Numberblocks",
-          "start": "2026-12-31T14:00:00Z",
-          "end": "2026-12-31T15:00:00Z"
-        },
-        {
-          "title": "Petit",
-          "start": "2026-12-31T15:00:00Z",
-          "end": "2026-12-31T16:00:00Z"
-        },
-        {
-          "title": "Hora NTV sorpresa",
-          "start": "2026-12-31T16:00:00Z",
-          "end": "2026-12-31T17:00:00Z"
-        },
-        {
-          "title": "Mithy el explorador",
-          "start": "2026-12-31T17:00:00Z",
-          "end": "2026-12-31T17:30:00Z"
-        },
-        {
-          "title": "Tripulantes, ¡a jugar!",
-          "start": "2026-12-31T17:30:00Z",
-          "end": "2026-12-31T18:00:00Z"
-        },
-        {
-          "title": "Boca sucia",
-          "start": "2026-12-31T18:00:00Z",
-          "end": "2026-12-31T19:00:00Z"
-        },
-        {
-          "title": "10 cosas que no sabías",
-          "start": "2026-12-31T19:00:00Z",
-          "end": "2026-12-31T19:30:00Z"
-        },
-        {
-          "title": "Academia de superhéroes",
-          "start": "2026-12-31T19:30:00Z",
-          "end": "2026-12-31T20:00:00Z"
-        },
-        {
-          "title": "Quique H detective",
-          "start": "2026-12-31T20:00:00Z",
-          "end": "2026-12-31T20:30:00Z"
-        },
-        {
-          "title": "Efecto N",
-          "start": "2026-12-31T20:30:00Z",
-          "end": "2026-12-31T23:00:00Z"
-        },
-        {
-          "title": "¿Qué sucede?",
-          "start": "2026-12-31T23:00:00Z",
-          "end": "2027-01-01T00:00:00Z"
-        },
-        {
-          "title": "Especial de música",
-          "start": "2027-01-01T00:00:00Z",
-          "end": "2027-01-01T01:00:00Z"
-        },
-        {
-          "title": "Especial de música",
-          "start": "2027-01-01T01:00:00Z",
-          "end": "2027-01-01T02:00:00Z"
-        },
-        {
-          "title": "Especial de música",
-          "start": "2027-01-01T02:00:00Z",
-          "end": "2027-01-01T03:00:00Z"
-        },
-        {
-          "title": "Especial de música",
-          "start": "2027-01-01T03:00:00Z",
-          "end": "2027-01-01T03:10:00Z"
-        },
-        {
-          "title": "Especial de música",
-          "start": "2027-01-01T03:10:00Z",
-          "end": "2027-01-01T03:30:00Z"
-        },
-        {
-          "title": "Fuegos artificiales",
-          "start": "2027-01-01T03:30:00Z",
-          "end": "2027-01-01T04:00:00Z"
-        },
         {
           "title": "Fuera del aire",
           "start": "2027-01-01T04:00:00Z",
@@ -2458,6 +2248,121 @@
           "title": "Fuera del aire",
           "start": "2027-01-02T04:00:00Z",
           "end": "2027-01-02T09:00:00Z"
+        },
+        {
+          "title": "Canciones NTV",
+          "start": "2027-01-02T09:00:00Z",
+          "end": "2027-01-02T10:00:00Z"
+        },
+        {
+          "title": "El payaso Plim Plim",
+          "start": "2027-01-02T10:00:00Z",
+          "end": "2027-01-02T11:00:00Z"
+        },
+        {
+          "title": "Mi perro Chocolo",
+          "start": "2027-01-02T11:00:00Z",
+          "end": "2027-01-02T12:00:00Z"
+        },
+        {
+          "title": "Momonsters",
+          "start": "2027-01-02T12:00:00Z",
+          "end": "2027-01-02T12:30:00Z"
+        },
+        {
+          "title": "Wow Lisa",
+          "start": "2027-01-02T12:30:00Z",
+          "end": "2027-01-02T13:00:00Z"
+        },
+        {
+          "title": "Numberblocks",
+          "start": "2027-01-02T13:00:00Z",
+          "end": "2027-01-02T14:00:00Z"
+        },
+        {
+          "title": "Animales de mi tierra",
+          "start": "2027-01-02T14:00:00Z",
+          "end": "2027-01-02T14:30:00Z"
+        },
+        {
+          "title": "Petit",
+          "start": "2027-01-02T14:30:00Z",
+          "end": "2027-01-02T15:00:00Z"
+        },
+        {
+          "title": "Caleuchístico",
+          "start": "2027-01-02T15:00:00Z",
+          "end": "2027-01-02T15:30:00Z"
+        },
+        {
+          "title": "Microterrícolas",
+          "start": "2027-01-02T15:30:00Z",
+          "end": "2027-01-02T16:30:00Z"
+        },
+        {
+          "title": "Historias de la casa del árbol",
+          "start": "2027-01-02T16:30:00Z",
+          "end": "2027-01-02T17:30:00Z"
+        },
+        {
+          "title": "Zander",
+          "start": "2027-01-02T17:30:00Z",
+          "end": "2027-01-02T18:00:00Z"
+        },
+        {
+          "title": "Boca sucia",
+          "start": "2027-01-02T18:00:00Z",
+          "end": "2027-01-02T18:30:00Z"
+        },
+        {
+          "title": "Ideas Rompe-cráneos",
+          "start": "2027-01-02T18:30:00Z",
+          "end": "2027-01-02T19:00:00Z"
+        },
+        {
+          "title": "Ideas Rompe-cráneos",
+          "start": "2027-01-02T19:00:00Z",
+          "end": "2027-01-02T19:30:00Z"
+        },
+        {
+          "title": "Efecto N",
+          "start": "2027-01-02T19:30:00Z",
+          "end": "2027-01-02T22:00:00Z"
+        },
+        {
+          "title": "¿Qué sucede?",
+          "start": "2027-01-02T22:00:00Z",
+          "end": "2027-01-02T23:00:00Z"
+        },
+        {
+          "title": "Deportes sin límites",
+          "start": "2027-01-02T23:00:00Z",
+          "end": "2027-01-03T00:00:00Z"
+        },
+        {
+          "title": "Entrada Liberada",
+          "start": "2027-01-03T00:00:00Z",
+          "end": "2027-01-03T01:00:00Z"
+        },
+        {
+          "title": "Selva viva: Patagonia",
+          "start": "2027-01-03T01:00:00Z",
+          "end": "2027-01-03T02:00:00Z"
+        },
+        {
+          "title": "Nunca es late para aprender",
+          "start": "2027-01-03T02:00:00Z",
+          "end": "2027-01-03T03:00:00Z"
+        },
+        {
+          "title": "Cocina Lab",
+          "start": "2027-01-03T03:00:00Z",
+          "end": "2027-01-03T04:00:00Z"
+        },
+        {
+          "title": "Fuera del aire",
+          "start": "2027-01-03T04:00:00Z",
+          "end": "2027-01-03T09:00:00Z"
         }
       ]
     },
