@@ -48,27 +48,6 @@
   <channel id="1017">
     <display-name lang="es">U Chile TV</display-name>
   </channel>
-  <programme channel="1733" start="20270101193000 +0000" stop="20270101211500 +0000">
-    <title lang="es">Volcano</title>
-  </programme>
-  <programme channel="1733" start="20270101220500 +0000" stop="20270102000000 +0000">
-    <title lang="es">Lugares que hablan</title>
-  </programme>
-  <programme channel="1733" start="20270102000000 +0000" stop="20270102011000 +0000">
-    <title lang="es">Teletrece Noticias</title>
-  </programme>
-  <programme channel="1733" start="20270102011000 +0000" stop="20270102012000 +0000">
-    <title lang="es">El tiempo</title>
-  </programme>
-  <programme channel="1733" start="20270102012000 +0000" stop="20270102030500 +0000">
-    <title lang="es">Lugares que hablan</title>
-  </programme>
-  <programme channel="1733" start="20270102030500 +0000" stop="20270102042000 +0000">
-    <title lang="es">El clan, en busca de la aventura</title>
-  </programme>
-  <programme channel="1733" start="20270102042000 +0000" stop="20270102053000 +0000">
-    <title lang="es">El clan, en busca de la aventura</title>
-  </programme>
   <programme channel="1733" start="20270102053000 +0000" stop="20270102093000 +0000">
     <title lang="es">T13 en vivo</title>
   </programme>
@@ -135,23 +114,20 @@
   <programme channel="1733" start="20270103173000 +0000" stop="20270103193000 +0000">
     <title lang="es">Tornado</title>
   </programme>
-  <programme channel="455" start="20270101190000 +0000" stop="20270101211500 +0000">
-    <title lang="es">Rápidos y furiosos 6</title>
+  <programme channel="1733" start="20270103193000 +0000" stop="20270103212000 +0000">
+    <title lang="es">Volcano</title>
   </programme>
-  <programme channel="455" start="20270101211500 +0000" stop="20270101230000 +0000">
-    <title lang="es">Legalmente rubia</title>
+  <programme channel="1733" start="20270103212000 +0000" stop="20270104000000 +0000">
+    <title lang="es">Lugares que hablan</title>
   </programme>
-  <programme channel="455" start="20270101230000 +0000" stop="20270102010500 +0000">
-    <title lang="es">Meganoticias prime</title>
+  <programme channel="1733" start="20270104000000 +0000" stop="20270104013500 +0000">
+    <title lang="es">Teletrece Noticias</title>
   </programme>
-  <programme channel="455" start="20270102010500 +0000" stop="20270102011000 +0000">
+  <programme channel="1733" start="20270104013500 +0000" stop="20270104014500 +0000">
     <title lang="es">El tiempo</title>
   </programme>
-  <programme channel="455" start="20270102011000 +0000" stop="20270102033000 +0000">
-    <title lang="es">Detrás del muro</title>
-  </programme>
-  <programme channel="455" start="20270102033000 +0000" stop="20270102043000 +0000">
-    <title lang="es">Plan V</title>
+  <programme channel="1733" start="20270104014500 +0000" stop="20270104032500 +0000">
+    <title lang="es">Socios por el mundo mediterráneo</title>
   </programme>
   <programme channel="455" start="20270102043000 +0000" stop="20270102110000 +0000">
     <title lang="es">Fuera del aire</title>
@@ -210,20 +186,20 @@
   <programme channel="455" start="20270103190000 +0000" stop="20270103210000 +0000">
     <title lang="es">Rápido y furioso 4</title>
   </programme>
-  <programme channel="1569" start="20270101183000 +0000" stop="20270101213000 +0000">
-    <title lang="es">La mexicana</title>
+  <programme channel="455" start="20270103210000 +0000" stop="20270103220000 +0000">
+    <title lang="es">Nuestras fiestas : La Fiesta del Reitimiento de Chancho de Queilen, Chiloé</title>
   </programme>
-  <programme channel="1569" start="20270101213000 +0000" stop="20270101230000 +0000">
-    <title lang="es">Especial Humor</title>
+  <programme channel="455" start="20270103220000 +0000" stop="20270103232000 +0000">
+    <title lang="es">Detrás del muro : Lo mejor</title>
   </programme>
-  <programme channel="1569" start="20270101230000 +0000" stop="20270102012500 +0000">
-    <title lang="es">Chilevisión noticias central</title>
+  <programme channel="455" start="20270103232000 +0000" stop="20270104013500 +0000">
+    <title lang="es">Meganoticias prime</title>
   </programme>
-  <programme channel="1569" start="20270102012500 +0000" stop="20270102033000 +0000">
-    <title lang="es">Primer plano : Especial</title>
+  <programme channel="455" start="20270104013500 +0000" stop="20270104014000 +0000">
+    <title lang="es">El tiempo</title>
   </programme>
-  <programme channel="1569" start="20270102033000 +0000" stop="20270102050000 +0000">
-    <title lang="es">Gran hermano : La fiesta</title>
+  <programme channel="455" start="20270104014000 +0000" stop="20270104034500 +0000">
+    <title lang="es">¿Volverías con tu ex? 2: Lo mejor</title>
   </programme>
   <programme channel="1569" start="20270102050000 +0000" stop="20270102090000 +0000">
     <title lang="es">Programación trasnoche</title>
@@ -282,32 +258,17 @@
   <programme channel="1569" start="20270103180000 +0000" stop="20270103210000 +0000">
     <title lang="es">Sabingo</title>
   </programme>
-  <programme channel="452" start="20270101201500 +0000" stop="20270101221500 +0000">
-    <title lang="es">El día después de mañana</title>
+  <programme channel="1569" start="20270103210000 +0000" stop="20270103220000 +0000">
+    <title lang="es">Sabingo</title>
   </programme>
-  <programme channel="452" start="20270101221500 +0000" stop="20270102000000 +0000">
-    <title lang="es">Lo imposible</title>
+  <programme channel="1569" start="20270103220000 +0000" stop="20270104000000 +0000">
+    <title lang="es">Pasapalabra</title>
   </programme>
-  <programme channel="452" start="20270102000000 +0000" stop="20270102013000 +0000">
-    <title lang="es">24 horas central</title>
+  <programme channel="1569" start="20270104000000 +0000" stop="20270104013000 +0000">
+    <title lang="es">Chilevisión noticias central</title>
   </programme>
-  <programme channel="452" start="20270102013000 +0000" stop="20270102013500 +0000">
-    <title lang="es">TV Tiempo</title>
-  </programme>
-  <programme channel="452" start="20270102013500 +0000" stop="20270102033000 +0000">
-    <title lang="es">La guerra de los mundos</title>
-  </programme>
-  <programme channel="452" start="20270102033000 +0000" stop="20270102041500 +0000">
-    <title lang="es">El día menos pensado</title>
-  </programme>
-  <programme channel="452" start="20270102041500 +0000" stop="20270102050000 +0000">
-    <title lang="es">El día menos pensado</title>
-  </programme>
-  <programme channel="452" start="20270102050000 +0000" stop="20270102051500 +0000">
-    <title lang="es">TV tiempo final</title>
-  </programme>
-  <programme channel="452" start="20270102051500 +0000" stop="20270102060000 +0000">
-    <title lang="es">El Cuento del Tío</title>
+  <programme channel="1569" start="20270104013000 +0000" stop="20270104034500 +0000">
+    <title lang="es">Gran hermano</title>
   </programme>
   <programme channel="452" start="20270102060000 +0000" stop="20270102070000 +0000">
     <title lang="es">El Cuento del Tío</title>
@@ -390,23 +351,17 @@
   <programme channel="452" start="20270103183000 +0000" stop="20270103230000 +0000">
     <title lang="es">Chile conectado</title>
   </programme>
-  <programme channel="790" start="20270101200000 +0000" stop="20270101203000 +0000">
-    <title lang="es">Nazaré</title>
+  <programme channel="452" start="20270103230000 +0000" stop="20270104000000 +0000">
+    <title lang="es">MasterChef Chile : Lo mejor</title>
   </programme>
-  <programme channel="790" start="20270101203000 +0000" stop="20270101213000 +0000">
-    <title lang="es">Las muñecas de la mafia 2</title>
+  <programme channel="452" start="20270104000000 +0000" stop="20270104013500 +0000">
+    <title lang="es">24 horas central</title>
   </programme>
-  <programme channel="790" start="20270101213000 +0000" stop="20270101223000 +0000">
-    <title lang="es">Hudson &amp; Rex</title>
+  <programme channel="452" start="20270104013500 +0000" stop="20270104014000 +0000">
+    <title lang="es">TV Tiempo</title>
   </programme>
-  <programme channel="790" start="20270101223000 +0000" stop="20270101234500 +0000">
-    <title lang="es">El tesoro</title>
-  </programme>
-  <programme channel="790" start="20270101234500 +0000" stop="20270102010000 +0000">
-    <title lang="es">Into the Badlands</title>
-  </programme>
-  <programme channel="790" start="20270102010000 +0000" stop="20270102030000 +0000">
-    <title lang="es">Película</title>
+  <programme channel="452" start="20270104014000 +0000" stop="20270104034500 +0000">
+    <title lang="es">MasterChef Chile</title>
   </programme>
   <programme channel="790" start="20270102030000 +0000" stop="20270102100000 +0000">
     <title lang="es">Fuera del aire</title>
@@ -504,32 +459,17 @@
   <programme channel="790" start="20270103180000 +0000" stop="20270103230000 +0000">
     <title lang="es">Programa pagado</title>
   </programme>
-  <programme channel="458" start="20270101200000 +0000" stop="20270101203000 +0000">
-    <title lang="es">Tal cual</title>
+  <programme channel="790" start="20270103230000 +0000" stop="20270104000000 +0000">
+    <title lang="es">Los impostores</title>
   </programme>
-  <programme channel="458" start="20270101203000 +0000" stop="20270101210000 +0000">
-    <title lang="es">Los secretos de...</title>
+  <programme channel="790" start="20270104000000 +0000" stop="20270104010000 +0000">
+    <title lang="es">Rookie Blue</title>
   </programme>
-  <programme channel="458" start="20270101210000 +0000" stop="20270101230000 +0000">
-    <title lang="es">No es lo mismo</title>
+  <programme channel="790" start="20270104010000 +0000" stop="20270104020000 +0000">
+    <title lang="es">Vikingos</title>
   </programme>
-  <programme channel="458" start="20270101230000 +0000" stop="20270102003000 +0000">
-    <title lang="es">Se puso bueno</title>
-  </programme>
-  <programme channel="458" start="20270102003000 +0000" stop="20270102010000 +0000">
-    <title lang="es">Infieles</title>
-  </programme>
-  <programme channel="458" start="20270102010000 +0000" stop="20270102023000 +0000">
-    <title lang="es">Tal cual</title>
-  </programme>
-  <programme channel="458" start="20270102023000 +0000" stop="20270102033000 +0000">
-    <title lang="es">Infieles</title>
-  </programme>
-  <programme channel="458" start="20270102033000 +0000" stop="20270102050000 +0000">
-    <title lang="es">Se puso bueno</title>
-  </programme>
-  <programme channel="458" start="20270102050000 +0000" stop="20270102053000 +0000">
-    <title lang="es">Pachamama y Putumayo</title>
+  <programme channel="790" start="20270104020000 +0000" stop="20270104050000 +0000">
+    <title lang="es">Hispania, la leyenda</title>
   </programme>
   <programme channel="458" start="20270102053000 +0000" stop="20270102070000 +0000">
     <title lang="es">Tal cual</title>
@@ -684,74 +624,32 @@
   <programme channel="458" start="20270103190000 +0000" stop="20270103200000 +0000">
     <title lang="es">Estilo Chic</title>
   </programme>
-  <programme channel="448" start="20270101190000 +0000" stop="20270101203000 +0000">
-    <title lang="es">24 horas a la hora</title>
+  <programme channel="458" start="20270103200000 +0000" stop="20270103203000 +0000">
+    <title lang="es">Vagamundo</title>
   </programme>
-  <programme channel="448" start="20270101203000 +0000" stop="20270101213000 +0000">
-    <title lang="es">24 horas deportes</title>
+  <programme channel="458" start="20270103203000 +0000" stop="20270103210000 +0000">
+    <title lang="es">Vagamundo</title>
   </programme>
-  <programme channel="448" start="20270101213000 +0000" stop="20270101220000 +0000">
-    <title lang="es">24 horas a la hora</title>
+  <programme channel="458" start="20270103210000 +0000" stop="20270103213000 +0000">
+    <title lang="es">Aires de Chile</title>
   </programme>
-  <programme channel="448" start="20270101220000 +0000" stop="20270101221500 +0000">
-    <title lang="es">Conciencia 24-7</title>
+  <programme channel="458" start="20270103213000 +0000" stop="20270103220000 +0000">
+    <title lang="es">Tal cual : Tal cual, lo mejor</title>
   </programme>
-  <programme channel="448" start="20270101221500 +0000" stop="20270101223000 +0000">
-    <title lang="es">Entrevistas 24</title>
+  <programme channel="458" start="20270103220000 +0000" stop="20270103230000 +0000">
+    <title lang="es">Sabores sin límites</title>
   </programme>
-  <programme channel="448" start="20270101223000 +0000" stop="20270101230000 +0000">
-    <title lang="es">24 horas a la hora</title>
+  <programme channel="458" start="20270103230000 +0000" stop="20270104003000 +0000">
+    <title lang="es">Se puso bueno</title>
   </programme>
-  <programme channel="448" start="20270101230000 +0000" stop="20270101231500 +0000">
-    <title lang="es">Economía DW</title>
+  <programme channel="458" start="20270104003000 +0000" stop="20270104010000 +0000">
+    <title lang="es">DTE</title>
   </programme>
-  <programme channel="448" start="20270101231500 +0000" stop="20270101233000 +0000">
-    <title lang="es">Entrevistas 24</title>
+  <programme channel="458" start="20270104010000 +0000" stop="20270104023000 +0000">
+    <title lang="es">Tal cual : Tal cual, lo mejor</title>
   </programme>
-  <programme channel="448" start="20270101233000 +0000" stop="20270102000000 +0000">
-    <title lang="es">24 horas deportes</title>
-  </programme>
-  <programme channel="448" start="20270102000000 +0000" stop="20270102013000 +0000">
-    <title lang="es">24 horas central</title>
-  </programme>
-  <programme channel="448" start="20270102013000 +0000" stop="20270102014500 +0000">
-    <title lang="es">Ventana al mundo</title>
-  </programme>
-  <programme channel="448" start="20270102014500 +0000" stop="20270102021500 +0000">
-    <title lang="es">El especialista responde</title>
-  </programme>
-  <programme channel="448" start="20270102021500 +0000" stop="20270102023000 +0000">
-    <title lang="es">24 Cuadros</title>
-  </programme>
-  <programme channel="448" start="20270102023000 +0000" stop="20270102024500 +0000">
-    <title lang="es">Entrevistas 24</title>
-  </programme>
-  <programme channel="448" start="20270102024500 +0000" stop="20270102030000 +0000">
-    <title lang="es">Entrevistas 24</title>
-  </programme>
-  <programme channel="448" start="20270102030000 +0000" stop="20270102033000 +0000">
-    <title lang="es">24 horas a la hora</title>
-  </programme>
-  <programme channel="448" start="20270102033000 +0000" stop="20270102034500 +0000">
-    <title lang="es">Entrevistas 24</title>
-  </programme>
-  <programme channel="448" start="20270102034500 +0000" stop="20270102040000 +0000">
-    <title lang="es">DW analiza</title>
-  </programme>
-  <programme channel="448" start="20270102040000 +0000" stop="20270102043000 +0000">
-    <title lang="es">24 horas a la hora</title>
-  </programme>
-  <programme channel="448" start="20270102043000 +0000" stop="20270102050000 +0000">
-    <title lang="es">24 horas a la hora</title>
-  </programme>
-  <programme channel="448" start="20270102050000 +0000" stop="20270102053000 +0000">
-    <title lang="es">24 horas a la hora</title>
-  </programme>
-  <programme channel="448" start="20270102053000 +0000" stop="20270102061500 +0000">
-    <title lang="es">24 horas a la hora</title>
-  </programme>
-  <programme channel="448" start="20270102061500 +0000" stop="20270102064500 +0000">
-    <title lang="es">24 horas a la hora</title>
+  <programme channel="458" start="20270104023000 +0000" stop="20270104033000 +0000">
+    <title lang="es">DTE</title>
   </programme>
   <programme channel="448" start="20270102064500 +0000" stop="20270102071500 +0000">
     <title lang="es">24 horas a la hora</title>
@@ -915,35 +813,44 @@
   <programme channel="448" start="20270103190000 +0000" stop="20270103203000 +0000">
     <title lang="es">24 horas a la hora</title>
   </programme>
-  <programme channel="1153" start="20270101200000 +0000" stop="20270101210000 +0000">
-    <title lang="es">Bolsillo CHV</title>
+  <programme channel="448" start="20270103203000 +0000" stop="20270103213000 +0000">
+    <title lang="es">24 horas deportes</title>
   </programme>
-  <programme channel="1153" start="20270101210000 +0000" stop="20270101213000 +0000">
-    <title lang="es">CHV Noticias te ayuda</title>
+  <programme channel="448" start="20270103213000 +0000" stop="20270103220000 +0000">
+    <title lang="es">24 horas a la hora</title>
   </programme>
-  <programme channel="1153" start="20270101213000 +0000" stop="20270101220000 +0000">
-    <title lang="es">Hoy en el mundo: Resumen semanal</title>
+  <programme channel="448" start="20270103220000 +0000" stop="20270103223000 +0000">
+    <title lang="es">El especialista responde</title>
   </programme>
-  <programme channel="1153" start="20270101220000 +0000" stop="20270101230000 +0000">
-    <title lang="es">CHV futuro</title>
+  <programme channel="448" start="20270103223000 +0000" stop="20270103230000 +0000">
+    <title lang="es">24 horas a la hora</title>
   </programme>
-  <programme channel="1153" start="20270101230000 +0000" stop="20270102012000 +0000">
-    <title lang="es">CHV Noticias Central</title>
+  <programme channel="448" start="20270103230000 +0000" stop="20270103231500 +0000">
+    <title lang="es">Conciencia 24-7</title>
   </programme>
-  <programme channel="1153" start="20270102012000 +0000" stop="20270102020000 +0000">
-    <title lang="es">La entrevista de Daniel Matamala</title>
+  <programme channel="448" start="20270103231500 +0000" stop="20270103233000 +0000">
+    <title lang="es">Entrevistas 24</title>
   </programme>
-  <programme channel="1153" start="20270102020000 +0000" stop="20270102030000 +0000">
-    <title lang="es">Reportajes: CHV Noticias</title>
+  <programme channel="448" start="20270103233000 +0000" stop="20270104000000 +0000">
+    <title lang="es">24 horas deportes</title>
   </programme>
-  <programme channel="1153" start="20270102030000 +0000" stop="20270102040000 +0000">
-    <title lang="es">El año en una semana</title>
+  <programme channel="448" start="20270104000000 +0000" stop="20270104013000 +0000">
+    <title lang="es">24 horas central</title>
   </programme>
-  <programme channel="1153" start="20270102040000 +0000" stop="20270102050000 +0000">
-    <title lang="es">El año en una semana</title>
+  <programme channel="448" start="20270104013000 +0000" stop="20270104020000 +0000">
+    <title lang="es">Especial Sonidos</title>
   </programme>
-  <programme channel="1153" start="20270102050000 +0000" stop="20270102060000 +0000">
-    <title lang="es">El año en una semana</title>
+  <programme channel="448" start="20270104020000 +0000" stop="20270104021500 +0000">
+    <title lang="es">Entrevistas 24</title>
+  </programme>
+  <programme channel="448" start="20270104021500 +0000" stop="20270104023000 +0000">
+    <title lang="es">Conciencia 24-7</title>
+  </programme>
+  <programme channel="448" start="20270104023000 +0000" stop="20270104030000 +0000">
+    <title lang="es">24 horas a la hora</title>
+  </programme>
+  <programme channel="448" start="20270104030000 +0000" stop="20270104033000 +0000">
+    <title lang="es">24 horas a la hora</title>
   </programme>
   <programme channel="1153" start="20270102060000 +0000" stop="20270102070000 +0000">
     <title lang="es">El año en una semana</title>
@@ -1047,47 +954,35 @@
   <programme channel="1153" start="20270103183000 +0000" stop="20270103193000 +0000">
     <title lang="es">CHV futuro</title>
   </programme>
-  <programme channel="1054" start="20270101190000 +0000" stop="20270101210000 +0000">
-    <title lang="es">Informe T13</title>
+  <programme channel="1153" start="20270103193000 +0000" stop="20270103200000 +0000">
+    <title lang="es">El año en una semana</title>
   </programme>
-  <programme channel="1054" start="20270101210000 +0000" stop="20270101213000 +0000">
-    <title lang="es">Conversaciones T13</title>
+  <programme channel="1153" start="20270103200000 +0000" stop="20270103210000 +0000">
+    <title lang="es">Bolsillo CHV</title>
   </programme>
-  <programme channel="1054" start="20270101213000 +0000" stop="20270101220000 +0000">
-    <title lang="es">En primera fila</title>
+  <programme channel="1153" start="20270103210000 +0000" stop="20270103213000 +0000">
+    <title lang="es">CHV Noticias te ayuda</title>
   </programme>
-  <programme channel="1054" start="20270101220000 +0000" stop="20270101223000 +0000">
-    <title lang="es">El Mundo Hoy</title>
+  <programme channel="1153" start="20270103213000 +0000" stop="20270103220000 +0000">
+    <title lang="es">Hoy en el mundo: Resumen semanal</title>
   </programme>
-  <programme channel="1054" start="20270101223000 +0000" stop="20270101230000 +0000">
-    <title lang="es">Vida y salud</title>
+  <programme channel="1153" start="20270103220000 +0000" stop="20270103223000 +0000">
+    <title lang="es">Pelota al piso</title>
   </programme>
-  <programme channel="1054" start="20270101230000 +0000" stop="20270102000000 +0000">
-    <title lang="es">Reportajes</title>
+  <programme channel="1153" start="20270103223000 +0000" stop="20270103233000 +0000">
+    <title lang="es">CHV futuro</title>
   </programme>
-  <programme channel="1054" start="20270102000000 +0000" stop="20270102013000 +0000">
-    <title lang="es">Teletrece Noticias</title>
+  <programme channel="1153" start="20270103233000 +0000" stop="20270104013000 +0000">
+    <title lang="es">CHV Noticias Central</title>
   </programme>
-  <programme channel="1054" start="20270102013000 +0000" stop="20270102014000 +0000">
-    <title lang="es">El tiempo</title>
+  <programme channel="1153" start="20270104013000 +0000" stop="20270104020000 +0000">
+    <title lang="es">La entrevista de Macarena Pizarro</title>
   </programme>
-  <programme channel="1054" start="20270102014000 +0000" stop="20270102024000 +0000">
-    <title lang="es">La canción de todos</title>
+  <programme channel="1153" start="20270104020000 +0000" stop="20270104030000 +0000">
+    <title lang="es">Reportajes: CHV Noticias</title>
   </programme>
-  <programme channel="1054" start="20270102024000 +0000" stop="20270102034000 +0000">
-    <title lang="es">Reportajes</title>
-  </programme>
-  <programme channel="1054" start="20270102034000 +0000" stop="20270102043000 +0000">
-    <title lang="es">En primera fila</title>
-  </programme>
-  <programme channel="1054" start="20270102043000 +0000" stop="20270102050000 +0000">
-    <title lang="es">Conversaciones T13</title>
-  </programme>
-  <programme channel="1054" start="20270102050000 +0000" stop="20270102060000 +0000">
-    <title lang="es">Informe T13</title>
-  </programme>
-  <programme channel="1054" start="20270102060000 +0000" stop="20270102063000 +0000">
-    <title lang="es">Vida y salud</title>
+  <programme channel="1153" start="20270104030000 +0000" stop="20270104040000 +0000">
+    <title lang="es">El año en una semana</title>
   </programme>
   <programme channel="1054" start="20270102063000 +0000" stop="20270102070000 +0000">
     <title lang="es">Conversaciones T13</title>
@@ -1218,14 +1113,35 @@
   <programme channel="1054" start="20270103190000 +0000" stop="20270103200000 +0000">
     <title lang="es">Informe T13</title>
   </programme>
-  <programme channel="421" start="20270101170000 +0000" stop="20270101210000 +0000">
-    <title lang="es">Bio Bio TV</title>
+  <programme channel="1054" start="20270103200000 +0000" stop="20270103210000 +0000">
+    <title lang="es">Micrófono abierto</title>
   </programme>
-  <programme channel="421" start="20270101210000 +0000" stop="20270102010000 +0000">
-    <title lang="es">Bio Bio TV</title>
+  <programme channel="1054" start="20270103210000 +0000" stop="20270103213000 +0000">
+    <title lang="es">Conversaciones T13</title>
   </programme>
-  <programme channel="421" start="20270102010000 +0000" stop="20270102050000 +0000">
-    <title lang="es">Bio Bio TV</title>
+  <programme channel="1054" start="20270103213000 +0000" stop="20270103220000 +0000">
+    <title lang="es">Vida y salud</title>
+  </programme>
+  <programme channel="1054" start="20270103220000 +0000" stop="20270103223000 +0000">
+    <title lang="es">Mercado en vivo</title>
+  </programme>
+  <programme channel="1054" start="20270103223000 +0000" stop="20270103230000 +0000">
+    <title lang="es">El Mundo Hoy</title>
+  </programme>
+  <programme channel="1054" start="20270103230000 +0000" stop="20270104000000 +0000">
+    <title lang="es">Reportajes</title>
+  </programme>
+  <programme channel="1054" start="20270104000000 +0000" stop="20270104013000 +0000">
+    <title lang="es">Teletrece Noticias</title>
+  </programme>
+  <programme channel="1054" start="20270104013000 +0000" stop="20270104014000 +0000">
+    <title lang="es">El tiempo</title>
+  </programme>
+  <programme channel="1054" start="20270104014000 +0000" stop="20270104024000 +0000">
+    <title lang="es">Chile Lindo</title>
+  </programme>
+  <programme channel="1054" start="20270104024000 +0000" stop="20270104031000 +0000">
+    <title lang="es">Mercado en vivo</title>
   </programme>
   <programme channel="421" start="20270102050000 +0000" stop="20270102090000 +0000">
     <title lang="es">Bio Bio TV</title>
@@ -1257,29 +1173,11 @@
   <programme channel="421" start="20270103170000 +0000" stop="20270103210000 +0000">
     <title lang="es">Bio Bio TV</title>
   </programme>
-  <programme channel="45" start="20270101193000 +0000" stop="20270101203000 +0000">
-    <title lang="es">Locos lab</title>
+  <programme channel="421" start="20270103210000 +0000" stop="20270104010000 +0000">
+    <title lang="es">Bio Bio TV</title>
   </programme>
-  <programme channel="45" start="20270101203000 +0000" stop="20270101213000 +0000">
-    <title lang="es">Humanos</title>
-  </programme>
-  <programme channel="45" start="20270101213000 +0000" stop="20270101223000 +0000">
-    <title lang="es">Academia de superhéroes</title>
-  </programme>
-  <programme channel="45" start="20270101223000 +0000" stop="20270102000000 +0000">
-    <title lang="es">31 minutos</title>
-  </programme>
-  <programme channel="45" start="20270102000000 +0000" stop="20270102010000 +0000">
-    <title lang="es">Hacedor de hambre</title>
-  </programme>
-  <programme channel="45" start="20270102010000 +0000" stop="20270102020000 +0000">
-    <title lang="es">Tesoros naturales</title>
-  </programme>
-  <programme channel="45" start="20270102020000 +0000" stop="20270102030000 +0000">
-    <title lang="es">Chile conectado</title>
-  </programme>
-  <programme channel="45" start="20270102030000 +0000" stop="20270102040000 +0000">
-    <title lang="es">Cambio de rumbo</title>
+  <programme channel="421" start="20270104010000 +0000" stop="20270104050000 +0000">
+    <title lang="es">Bio Bio TV</title>
   </programme>
   <programme channel="45" start="20270102040000 +0000" stop="20270102090000 +0000">
     <title lang="es">Fuera del aire</title>
@@ -1397,5 +1295,29 @@
   </programme>
   <programme channel="45" start="20270103183000 +0000" stop="20270103193000 +0000">
     <title lang="es">Humanos</title>
+  </programme>
+  <programme channel="45" start="20270103193000 +0000" stop="20270103203000 +0000">
+    <title lang="es">Academia de superhéroes</title>
+  </programme>
+  <programme channel="45" start="20270103203000 +0000" stop="20270103220000 +0000">
+    <title lang="es">31 minutos</title>
+  </programme>
+  <programme channel="45" start="20270103220000 +0000" stop="20270103230000 +0000">
+    <title lang="es">Mágica ciencia</title>
+  </programme>
+  <programme channel="45" start="20270103230000 +0000" stop="20270104000000 +0000">
+    <title lang="es">Ciencia pop</title>
+  </programme>
+  <programme channel="45" start="20270104000000 +0000" stop="20270104010000 +0000">
+    <title lang="es">Tesoros naturales</title>
+  </programme>
+  <programme channel="45" start="20270104010000 +0000" stop="20270104020000 +0000">
+    <title lang="es">Chile circular</title>
+  </programme>
+  <programme channel="45" start="20270104020000 +0000" stop="20270104030000 +0000">
+    <title lang="es">Hacedor de hambre patrimonial</title>
+  </programme>
+  <programme channel="45" start="20270104030000 +0000" stop="20270104040000 +0000">
+    <title lang="es">Cambio de rumbo</title>
   </programme>
 </tv>
